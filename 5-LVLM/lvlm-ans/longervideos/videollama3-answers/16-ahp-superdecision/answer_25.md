@@ -1,0 +1,1 @@
+Peter Hirshinger states that the definition has shifted from being based on market share and financial performance to now including agility, innovation, and transformational capabilities.

@@ -1,0 +1,1 @@
+He emphasizes the importance of having a strong team and a clear vision.

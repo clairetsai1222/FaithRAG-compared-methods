@@ -1,0 +1,1 @@
+Bezos describes the 'overview effect' as a profound shift in perspective that occurs when looking at Earth from space. It creates a sense of awe and interconnectedness, leading him to believe that solving the problems on Earth is essential for the survival of humanity.

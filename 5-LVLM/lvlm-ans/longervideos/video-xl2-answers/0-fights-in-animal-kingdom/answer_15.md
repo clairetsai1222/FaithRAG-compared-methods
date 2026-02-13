@@ -1,0 +1,1 @@
+The man-of-war fish is a parasite that attaches itself to the tentacles of the sea nettle jellyfish.

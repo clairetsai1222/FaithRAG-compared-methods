@@ -1,0 +1,1 @@
+Yes, the announcement confirms the game's development by CD Projekt and its protagonist, Geralt of Rivia.

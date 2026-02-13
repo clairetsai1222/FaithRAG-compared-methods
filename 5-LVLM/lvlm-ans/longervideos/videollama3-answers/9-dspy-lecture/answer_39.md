@@ -1,0 +1,1 @@
+By using a well-designed trading plan, including a detailed risk management strategy and a clear set of entry and exit rules.

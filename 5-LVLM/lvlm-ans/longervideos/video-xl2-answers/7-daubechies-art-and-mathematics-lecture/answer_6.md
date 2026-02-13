@@ -1,0 +1,1 @@
+Mathematics was used to analyze the fragments' shapes and sizes, helping to determine their original locations and orientations.

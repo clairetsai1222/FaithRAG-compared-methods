@@ -1,0 +1,1 @@
+Host Chris Rock highlighted the city's diverse community, mentioning the presence of Korean and Vietnamese restaurants.

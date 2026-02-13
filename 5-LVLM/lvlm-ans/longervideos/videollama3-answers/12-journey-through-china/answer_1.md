@@ -1,0 +1,1 @@
+The video shows tourists interacting with locals, trying traditional food, and visiting cultural sites, highlighting the positive impact of tourism on local culture.

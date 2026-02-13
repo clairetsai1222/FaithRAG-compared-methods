@@ -1,0 +1,1 @@
+He believes the price is fair and that he's getting a good deal.

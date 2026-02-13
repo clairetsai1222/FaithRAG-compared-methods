@@ -1,0 +1,1 @@
+The video demonstrates dragging and dropping nodes to establish connections, with arrows indicating the direction of influence or evaluation.

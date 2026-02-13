@@ -1,0 +1,1 @@
+The escape system allows the crew to safely eject from the capsule in case of an emergency, ensuring their safety during high-altitude flights.

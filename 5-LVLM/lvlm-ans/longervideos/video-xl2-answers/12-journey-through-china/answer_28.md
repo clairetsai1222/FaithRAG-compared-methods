@@ -1,0 +1,1 @@
+Nasser Al-Attiyah, a former rally driver, is known for his aggressive and fast driving style. In contrast, Sébastien Loeb, a former Formula 1 driver, is described as more methodical and focused on precision.

@@ -1,0 +1,1 @@
+Saint-Gobain aims to reduce CO2 emissions by 70% in their products by 2050.

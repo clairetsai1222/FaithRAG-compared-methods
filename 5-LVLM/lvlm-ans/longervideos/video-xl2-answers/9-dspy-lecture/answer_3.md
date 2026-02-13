@@ -1,0 +1,1 @@
+The video highlights challenges like the need for more comprehensive datasets, better fine-tuning strategies, and improved evaluation metrics to enhance RAG systems' performance.

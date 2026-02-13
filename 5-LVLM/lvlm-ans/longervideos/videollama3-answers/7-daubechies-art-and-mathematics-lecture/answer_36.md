@@ -1,0 +1,1 @@
+Catherine Corrigan explains that 'Tech' is a leadership principle at Saint-Gobain, emphasizing the importance of innovation and technology in driving progress. She shares an example where they successfully applied their 'Tech' principle to develop a new product for the French market, highlighting the company's commitment to continuous improvement and adaptation.

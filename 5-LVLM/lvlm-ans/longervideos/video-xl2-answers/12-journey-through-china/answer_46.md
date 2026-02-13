@@ -1,0 +1,1 @@
+The FIA World Rally Championship has evolved by introducing new events like the Dakar Rally and the World Rally Masters, expanding its reach beyond traditional rally stages. Additionally, hybrid technology is being integrated into the cars, showcasing a shift towards more sustainable and efficient racing solutions.

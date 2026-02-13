@@ -1,0 +1,1 @@
+Bezos explains that he valued The Washington Post for its potential to be a 'long-term asset' and didn't prioritize immediate financial gains. He believes the acquisition aligns with his long-term vision for Amazon and its commitment to the community.

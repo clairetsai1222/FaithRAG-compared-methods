@@ -1,0 +1,1 @@
+The rivalry between Max Verstappen and Lando Norris has intensified the competition in the 2024 Formula 1 season. Their close racing positions have created a sense of excitement and anticipation among fans, adding to the overall drama and unpredictability of the championship.

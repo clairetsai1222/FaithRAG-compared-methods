@@ -1,0 +1,1 @@
+DSP was used to search for foundational information about Newton's laws and their applications in space exploration, enabling a step-by-step reasoning pathway.

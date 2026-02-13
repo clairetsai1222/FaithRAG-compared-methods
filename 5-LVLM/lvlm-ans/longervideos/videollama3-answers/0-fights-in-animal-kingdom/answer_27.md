@@ -1,0 +1,1 @@
+The narration emphasizes the intense competition for salmon among mother bears and their cubs.

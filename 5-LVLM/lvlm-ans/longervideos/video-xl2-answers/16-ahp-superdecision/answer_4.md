@@ -1,0 +1,1 @@
+By multiplying the weights of each criterion by the scores assigned to each alternative for that criterion, and then summing these products.

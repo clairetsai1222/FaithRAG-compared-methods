@@ -1,0 +1,1 @@
+The video mentions that DSPy uses a programming interface to allow users to define prompts in a modular way, eliminating the need for hard-coded templates.

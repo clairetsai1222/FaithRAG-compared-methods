@@ -1,0 +1,1 @@
+He suggests that consistent profitability can be achieved within a year.

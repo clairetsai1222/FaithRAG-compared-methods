@@ -1,0 +1,1 @@
+Mathematical algorithms were used to analyze and match fragments based on their shape, size, and color patterns.

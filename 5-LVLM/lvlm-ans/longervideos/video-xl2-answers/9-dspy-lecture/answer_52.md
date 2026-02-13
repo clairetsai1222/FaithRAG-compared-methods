@@ -1,0 +1,1 @@
+The trader should also consider the overall market condition, such as whether it is trending or ranging.

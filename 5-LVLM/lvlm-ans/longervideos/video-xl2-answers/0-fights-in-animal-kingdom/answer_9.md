@@ -1,0 +1,1 @@
+Arctic wolves use a coordinated pack strategy, while cheetahs rely on speed and individual hunting.

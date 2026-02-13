@@ -1,0 +1,1 @@
+DSPy uses a retrieval mechanism to find relevant passages from the internet and then combines them with the prompt to create a more informative context for the LLM.

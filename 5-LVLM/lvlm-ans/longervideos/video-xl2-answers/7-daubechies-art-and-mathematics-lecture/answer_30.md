@@ -1,0 +1,1 @@
+They use a 'Carbon Footprint Index' to track their progress.

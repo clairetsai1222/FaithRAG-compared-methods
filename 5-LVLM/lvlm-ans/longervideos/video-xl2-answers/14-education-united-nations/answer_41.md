@@ -1,0 +1,1 @@
+Bezos emphasizes the importance of being a good listener, focusing on the long-term vision, and being open to learning from others.

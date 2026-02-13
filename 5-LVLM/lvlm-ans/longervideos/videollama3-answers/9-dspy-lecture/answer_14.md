@@ -1,0 +1,1 @@
+Multi-hop searches involve retrieving information from multiple sources and combining it to answer complex questions. They demonstrate the DSP's capability to navigate through layers of information and apply reasoning to solve problems.

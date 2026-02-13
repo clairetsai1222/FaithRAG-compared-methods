@@ -1,0 +1,1 @@
+Jeff Bezos explains that the Giga initiative aims to provide every child with access to a computer and internet connection, ensuring they have the necessary tools for education in the digital age.

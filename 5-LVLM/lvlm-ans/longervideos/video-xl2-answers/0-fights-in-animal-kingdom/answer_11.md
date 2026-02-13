@@ -1,0 +1,1 @@
+The clownfish provides protection to the anemone by eating parasites, while the anemone offers shelter and camouflage for the clownfish.

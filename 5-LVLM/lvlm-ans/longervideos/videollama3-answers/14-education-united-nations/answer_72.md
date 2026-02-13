@@ -1,0 +1,1 @@
+He believes that young people are the future of the world and need to be empowered to take charge.

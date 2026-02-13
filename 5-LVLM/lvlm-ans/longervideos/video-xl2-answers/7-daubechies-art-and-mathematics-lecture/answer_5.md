@@ -1,0 +1,1 @@
+They are working on a project to virtually reunite three panels of a lost altarpiece, using advanced imaging techniques.

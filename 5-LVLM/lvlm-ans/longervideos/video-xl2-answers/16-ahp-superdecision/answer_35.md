@@ -1,0 +1,1 @@
+The National Park Service prioritizes projects based on factors like the number of people affected, the level of risk posed by contaminants, and the potential for cleanup to improve public health.

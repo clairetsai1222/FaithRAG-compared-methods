@@ -1,0 +1,1 @@
+Considering post-transplant outcomes is crucial for ensuring that organ transplants are not only successful but also beneficial to the recipients. By prioritizing patients with higher survival rates and avoiding 'futile transplants', healthcare systems can optimize resource allocation and improve overall patient outcomes.

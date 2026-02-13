@@ -1,0 +1,1 @@
+Rating scales are defined by creating a new node and setting the 'Type' to 'Rating Scale.' Users can then define the scale's name, description, and categories.

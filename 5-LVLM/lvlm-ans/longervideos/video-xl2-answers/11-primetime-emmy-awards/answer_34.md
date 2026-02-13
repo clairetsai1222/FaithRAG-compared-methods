@@ -1,0 +1,1 @@
+The 2024 Game Awards showcased a strong focus on narrative-driven games, with several titles receiving nominations and awards in categories like Best Story and Best Writing. The event also highlighted the growing popularity of VR gaming, with multiple VR games being nominated for awards.

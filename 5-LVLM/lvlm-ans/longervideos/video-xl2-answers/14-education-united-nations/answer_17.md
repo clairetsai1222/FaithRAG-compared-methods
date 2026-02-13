@@ -1,0 +1,1 @@
+Paid internships are argued to be beneficial for interns as they provide financial compensation and potentially enhance their career prospects. However, opponents argue that paid internships can create a power imbalance, potentially leading to exploitation and unfair treatment of interns compared to unpaid interns.

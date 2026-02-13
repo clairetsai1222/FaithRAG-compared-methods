@@ -1,0 +1,1 @@
+LangChain focuses on LLM interactions through a chain-of-thought approach, emphasizing reasoning paths and iterative refinement. LangGraph, on the other hand, leverages graph-based structures for more efficient and modular LLM interactions.

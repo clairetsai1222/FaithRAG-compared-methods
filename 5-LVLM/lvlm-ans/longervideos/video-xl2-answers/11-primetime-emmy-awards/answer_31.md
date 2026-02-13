@@ -1,0 +1,1 @@
+The video highlights the importance of community in gaming, showcasing how online platforms like Twitch and YouTube foster collaboration, competition, and shared experiences.

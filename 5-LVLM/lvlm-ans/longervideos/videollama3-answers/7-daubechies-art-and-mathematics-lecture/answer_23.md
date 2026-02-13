@@ -1,0 +1,1 @@
+The video does not provide a direct answer.

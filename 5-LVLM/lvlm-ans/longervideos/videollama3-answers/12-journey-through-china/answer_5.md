@@ -1,0 +1,1 @@
+They described it as a 'vibrant and bustling place' filled with the sounds of bargaining and the smell of spices.

@@ -1,0 +1,1 @@
+1. Teleprompters are tools that provide prompts to speakers in real-time, similar to how DSPy's teleprompter modules assist LLMs in understanding and generating responses based on input prompts.

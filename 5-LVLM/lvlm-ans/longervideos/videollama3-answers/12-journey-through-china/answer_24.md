@@ -1,0 +1,1 @@
+The video showcases the contrast between bustling urban centers and serene rural landscapes, highlighting the diverse experiences of Chinese people.

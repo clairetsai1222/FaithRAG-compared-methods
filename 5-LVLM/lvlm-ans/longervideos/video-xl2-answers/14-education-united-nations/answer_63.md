@@ -1,0 +1,1 @@
+At Amazon, Bezos is known for his hands-off approach, allowing employees to make decisions and take risks. At Blue Origin, he takes a more direct and involved role in the company's operations.

@@ -1,0 +1,1 @@
+The video suggests that crabs use the moon's position to synchronize their molting cycles, ensuring they molt during a time when predators are less active.

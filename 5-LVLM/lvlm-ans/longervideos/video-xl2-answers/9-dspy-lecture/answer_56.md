@@ -1,0 +1,1 @@
+The 'A book' represents the brokerage's own inventory of stocks, while the 'B book' contains orders from other traders. This distinction is crucial for traders to understand how their trades interact with the broader market and potentially influence prices.

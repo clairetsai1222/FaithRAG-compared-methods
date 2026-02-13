@@ -1,0 +1,1 @@
+Saint-Gobain offers financing options through partnerships with banks, enabling homeowners to pay for renovations over time rather than upfront.

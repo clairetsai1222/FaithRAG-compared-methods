@@ -1,0 +1,1 @@
+Absolute measurement provides a more accurate and reliable assessment of each alternative's performance, especially when there are many options to compare.

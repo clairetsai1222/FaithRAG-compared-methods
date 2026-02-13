@@ -1,0 +1,1 @@
+Ratings models are faster and more efficient for comparing many alternatives, while pairwise comparisons allow for more detailed analysis of individual criteria.

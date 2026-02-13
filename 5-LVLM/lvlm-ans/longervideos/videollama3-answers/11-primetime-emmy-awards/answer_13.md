@@ -1,0 +1,1 @@
+He mentions that they had to navigate the challenges of reporting on food distributions while being mindful of public health guidelines, especially in light of the pandemic.

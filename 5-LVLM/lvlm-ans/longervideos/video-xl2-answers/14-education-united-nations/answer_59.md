@@ -1,0 +1,1 @@
+Bezos believes that messy meetings, characterized by open discussion and diverse perspectives, lead to better ideas and solutions.

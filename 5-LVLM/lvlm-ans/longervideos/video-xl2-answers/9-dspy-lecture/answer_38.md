@@ -1,0 +1,1 @@
+Consistent trading success is achieved through a combination of strategies and techniques, including risk management, position sizing, stop losses, and taking profits.

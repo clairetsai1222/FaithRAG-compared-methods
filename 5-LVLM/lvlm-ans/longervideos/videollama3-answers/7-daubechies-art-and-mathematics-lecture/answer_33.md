@@ -1,0 +1,1 @@
+Benoit Bazin states that Saint-Gobain has committed to being carbon neutral by 2050.

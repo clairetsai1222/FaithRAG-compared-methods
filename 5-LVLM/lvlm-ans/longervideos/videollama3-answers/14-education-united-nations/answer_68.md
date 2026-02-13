@@ -1,0 +1,1 @@
+Bezos emphasizes the importance of 'wandering,' or taking time to observe and think, in his problem-solving approach. This concept is illustrated through the visual of a diver exploring the ocean depths, symbolizing the need for exploration and reflection.

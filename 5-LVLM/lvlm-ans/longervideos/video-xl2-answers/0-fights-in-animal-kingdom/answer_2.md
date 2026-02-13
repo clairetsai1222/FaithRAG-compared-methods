@@ -1,0 +1,1 @@
+Vampire finches are known to puncture the skin of other birds and feed on their blood. This behavior is thought to be a result of food scarcity, with the finches resorting to this extreme measure when other food sources are unavailable.

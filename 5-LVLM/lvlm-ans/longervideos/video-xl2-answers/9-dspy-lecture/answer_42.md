@@ -1,0 +1,1 @@
+Some brokers have a negative reputation due to their high fees, lack of transparency, and potentially unfair practices.

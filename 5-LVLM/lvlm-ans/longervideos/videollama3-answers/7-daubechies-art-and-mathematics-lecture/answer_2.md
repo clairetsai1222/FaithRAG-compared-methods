@@ -1,0 +1,1 @@
+Dr. Caspers explained that circular harmonics helped in analyzing the texture of fresco fragments, allowing for the identification of unique patterns and the reconstruction of the original artwork.

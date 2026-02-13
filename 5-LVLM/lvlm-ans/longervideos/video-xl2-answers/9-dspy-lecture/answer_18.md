@@ -1,0 +1,1 @@
+Traditional vector embedding techniques struggle with retrieving new research data because they rely on pre-existing knowledge graphs, which may not encompass the latest findings.

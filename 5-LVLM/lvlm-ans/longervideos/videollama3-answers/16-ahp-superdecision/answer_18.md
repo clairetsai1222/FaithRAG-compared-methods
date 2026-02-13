@@ -1,0 +1,1 @@
+The video demonstrates how to define rating scales in SuperDecisions by creating a new scale within the software's settings. It shows how to assign numerical values to different levels of preference, allowing users to input ratings for each alternative based on predefined criteria.

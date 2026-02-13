@@ -1,0 +1,1 @@
+The process involves a team of 10-15 people working together to create a concise document outlining the key points and objectives for the meeting. This document is then reviewed by Jeff Bezos, who provides feedback and makes edits before it is finalized.

@@ -1,0 +1,1 @@
+Bezos believes that regulation can stifle innovation by imposing unnecessary barriers and stifling creativity. He argues that the government should focus on creating a stable environment for businesses to thrive rather than trying to dictate specific outcomes.

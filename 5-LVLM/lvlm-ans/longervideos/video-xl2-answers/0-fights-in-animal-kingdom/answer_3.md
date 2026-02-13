@@ -1,0 +1,1 @@
+They lay their eggs on leaves, and the male frog carries the tadpoles to a water-filled crevice where they can develop into frogs.

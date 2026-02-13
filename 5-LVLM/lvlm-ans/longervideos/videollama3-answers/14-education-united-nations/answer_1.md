@@ -1,0 +1,1 @@
+Jeff Bezos states that 263 million children are not in school, and 100 million more join the ranks every year.

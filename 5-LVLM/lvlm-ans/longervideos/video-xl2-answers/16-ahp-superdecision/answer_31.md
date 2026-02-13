@@ -1,0 +1,1 @@
+John Yokim's early experiences with computers at the University of Pittsburgh, where he worked in the computer labs and accepted a full-time position in IT, laid the foundation for his career as a Chief Security Officer.

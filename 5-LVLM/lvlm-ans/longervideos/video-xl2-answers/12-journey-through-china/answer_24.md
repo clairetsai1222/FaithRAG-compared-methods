@@ -1,0 +1,1 @@
+The video contrasts the bustling city life with the serene beauty of rural areas, highlighting the diversity and richness of Chinese culture.

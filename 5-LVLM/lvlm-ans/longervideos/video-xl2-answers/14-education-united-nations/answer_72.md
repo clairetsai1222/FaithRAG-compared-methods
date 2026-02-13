@@ -1,0 +1,1 @@
+He believes that investing in education and empowering young people to become leaders is crucial for the future of society.

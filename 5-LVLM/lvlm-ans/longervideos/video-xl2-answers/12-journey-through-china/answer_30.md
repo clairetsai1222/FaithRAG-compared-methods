@@ -1,0 +1,1 @@
+The electric cars added a new dimension to the sport, requiring drivers to adapt their strategies and skills to handle the unique challenges of electric vehicles. This innovation enhanced the excitement and competitiveness of the championship, making it more thrilling for both participants and spectators.

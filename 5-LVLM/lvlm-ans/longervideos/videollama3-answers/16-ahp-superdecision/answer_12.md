@@ -1,0 +1,1 @@
+The AHP hierarchy creation involves defining the goal at the top, followed by criteria in the middle, and alternatives at the bottom. The software uses a drag-and-drop interface to organize these elements and allows for easy adjustment of their positions.

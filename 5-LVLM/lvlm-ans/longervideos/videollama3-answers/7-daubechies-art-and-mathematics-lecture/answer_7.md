@@ -1,0 +1,1 @@
+Professor Caspers explains that she and her team used a combination of image analysis, mathematical modeling, and computer simulations to create a virtual aging model. They then applied this model to the altarpiece to simulate the aging process and then reversed it to virtually rejuvenate the artwork.

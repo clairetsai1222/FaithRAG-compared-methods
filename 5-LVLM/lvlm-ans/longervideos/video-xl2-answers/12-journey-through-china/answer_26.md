@@ -1,0 +1,1 @@
+They emphasize the need to protect and preserve cultural heritage, especially in rapidly developing cities like Shanghai.

@@ -1,0 +1,1 @@
+The video suggests using techniques like chunking, where the input is divided into smaller segments that fit within the LLM's context limit.

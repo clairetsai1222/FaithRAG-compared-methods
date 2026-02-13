@@ -1,0 +1,1 @@
+The video mentions that Xinjiang has the longest highway in China, while Sichuan has the largest highway network.

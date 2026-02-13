@@ -1,0 +1,1 @@
+Education empowers individuals to understand the causes and consequences of climate change, develop sustainable practices, and advocate for policies that address environmental challenges.

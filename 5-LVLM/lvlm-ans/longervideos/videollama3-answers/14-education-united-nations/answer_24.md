@@ -1,0 +1,1 @@
+The video highlights the importance of digital technology in promoting access to quality education, especially for marginalized learners. Digital platforms and tools can bridge geographical and socio-economic gaps by providing equal opportunities for learning and skill development.

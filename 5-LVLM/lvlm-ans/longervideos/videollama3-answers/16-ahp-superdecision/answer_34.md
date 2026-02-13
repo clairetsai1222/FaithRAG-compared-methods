@@ -1,0 +1,1 @@
+This involves considering the impact of decisions on both immediate health outcomes and long-term strategic goals, weighing the ethical implications of resource distribution.

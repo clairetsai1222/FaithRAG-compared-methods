@@ -1,0 +1,1 @@
+The video suggests that NGOs and grassroots organizations can leverage technology, such as mobile phones and social media, to reach marginalized populations. They can also collaborate with local governments and communities to ensure their agendas are integrated into national policies and programs.

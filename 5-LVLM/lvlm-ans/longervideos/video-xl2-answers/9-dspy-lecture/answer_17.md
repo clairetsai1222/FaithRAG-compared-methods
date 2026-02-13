@@ -1,0 +1,1 @@
+The system uses DSPy to generate a list of candidate labels based on the input text, then ranks them using a language model to determine the most relevant ones.

@@ -1,0 +1,1 @@
+They have shifted from hunting fish to catching krill, a small crustacean.

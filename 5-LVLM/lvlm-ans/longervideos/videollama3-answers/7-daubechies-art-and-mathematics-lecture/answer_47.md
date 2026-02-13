@@ -1,0 +1,1 @@
+Exponent utilizes a combination of mechanical engineering, computer modeling, and data analysis to understand the biomechanics of injury. This approach allows them to simulate accidents, analyze forces, and develop predictive models to improve safety.

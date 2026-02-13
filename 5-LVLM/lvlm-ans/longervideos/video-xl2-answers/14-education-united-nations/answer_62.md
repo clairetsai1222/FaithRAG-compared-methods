@@ -1,0 +1,1 @@
+He believes that Montessori schools fostered his curiosity and love for learning, leading him to prioritize education in his own life.

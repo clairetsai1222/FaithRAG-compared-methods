@@ -1,0 +1,3 @@
+1. **Iterative Refinement**: The model continuously evaluates and refines its outputs, ensuring high accuracy and relevance.
+2. **Self-Improvement**: By generating and assessing its own responses, the model can identify areas for improvement and iteratively enhance its performance.
+3. **Learning from Mistakes**: The iterative process allows the model to learn from its mistakes, leading to improved decision-making over time.

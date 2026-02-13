@@ -1,0 +1,1 @@
+The steps include selecting the node representing the criteria, then choosing the sub-criteria to be linked. The user must ensure that all sub-criteria are connected to the node representing the criteria and that each sub-criteria is linked to only one node in the hierarchy.

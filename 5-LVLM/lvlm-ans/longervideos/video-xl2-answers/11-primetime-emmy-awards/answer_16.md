@@ -1,0 +1,1 @@
+The speaker emphasizes the importance of the production team, camera crew, and sound department in creating a successful show.

@@ -1,0 +1,1 @@
+Giselle Fernandez is a renowned actress known for her work in various TV shows and movies. She has won numerous awards, including the Emmy Award for Outstanding Lead Actress in a Drama Series for her role in 'The Handmaid's Tale.'

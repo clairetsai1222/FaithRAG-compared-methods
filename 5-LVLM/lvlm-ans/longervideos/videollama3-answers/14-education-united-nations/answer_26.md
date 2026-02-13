@@ -1,0 +1,1 @@
+Jeff Bezos emphasizes the need for lifelong learning and highlights the importance of building resilience in education systems to adapt to future challenges.

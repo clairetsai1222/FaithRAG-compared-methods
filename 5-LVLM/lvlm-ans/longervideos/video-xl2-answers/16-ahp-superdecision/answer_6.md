@@ -1,0 +1,1 @@
+By dragging and dropping them into the appropriate node.

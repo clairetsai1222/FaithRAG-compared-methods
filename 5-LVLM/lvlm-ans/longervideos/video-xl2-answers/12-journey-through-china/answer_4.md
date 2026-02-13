@@ -1,0 +1,1 @@
+The video highlights the stark contrast between China's modern, bustling cities and its traditional, rural villages.

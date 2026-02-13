@@ -1,0 +1,1 @@
+Emotions, thoughts, and feelings.

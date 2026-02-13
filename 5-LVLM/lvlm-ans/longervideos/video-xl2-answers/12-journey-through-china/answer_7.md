@@ -1,0 +1,1 @@
+The Grand Bazaar in Ürümqi was described as a large, bustling market with many shops and stalls, while the local market in Yining was smaller and more intimate.

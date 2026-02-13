@@ -1,0 +1,1 @@
+The male giant cuttlefish releases sperm into the water, while the female stores it inside her mantle cavity for later fertilization.

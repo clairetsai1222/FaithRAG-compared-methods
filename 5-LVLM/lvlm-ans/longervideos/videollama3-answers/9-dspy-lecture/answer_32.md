@@ -1,0 +1,4 @@
+1. **Hierarchical Encoding**: This approach involves breaking down long documents into smaller segments and encoding them separately, then reassembling the encoded segments to understand the overall context.
+2. **Hierarchical Decoding**: This method decodes the input sequence in a hierarchical manner, starting with shorter contexts and gradually expanding to longer ones, allowing the model to build up understanding progressively.
+3. **Prompt Engineering**: Designing prompts that guide the model to focus on relevant parts of the input, effectively managing context length by selectively providing information.
+4. **Task-Specific Pretraining**: Fine-tuning LLMs on specific tasks that require handling longer

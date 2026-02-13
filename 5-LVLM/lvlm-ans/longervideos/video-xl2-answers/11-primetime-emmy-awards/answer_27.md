@@ -1,0 +1,1 @@
+They express gratitude towards their teams, acknowledging the collective effort behind the game's success.

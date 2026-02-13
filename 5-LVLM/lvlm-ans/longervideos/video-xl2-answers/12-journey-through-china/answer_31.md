@@ -1,0 +1,1 @@
+The video suggests that Toyota's success is due to their strong engineering and technical expertise, as well as their strategic approach to both championships.

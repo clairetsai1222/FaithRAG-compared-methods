@@ -1,0 +1,1 @@
+When sub-criteria are present, the model synthesis process involves creating a separate decision node for each sub-criteria cluster. This allows for more detailed analysis and comparison of alternatives based on multiple criteria levels.

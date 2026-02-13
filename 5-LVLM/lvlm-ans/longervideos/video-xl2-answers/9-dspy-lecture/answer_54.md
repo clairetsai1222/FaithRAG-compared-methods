@@ -1,0 +1,1 @@
+By setting boundaries and not taking on other traders' emotions.

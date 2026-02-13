@@ -1,0 +1,1 @@
+The LEGO Foundation has developed the Play for Change program, which utilizes LEGO bricks and other materials to create interactive learning experiences in conflict zones and refugee camps.

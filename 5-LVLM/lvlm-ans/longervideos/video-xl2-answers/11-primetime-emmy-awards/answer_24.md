@@ -1,0 +1,1 @@
+The Game Awards celebrates a wide range of games, from action-packed adventures like 'Destiny 2' and 'Godzilla vs Kong,' to strategic board games like 'Project: Eternity.' This diversity highlights the broad appeal of gaming and caters to different tastes and preferences.

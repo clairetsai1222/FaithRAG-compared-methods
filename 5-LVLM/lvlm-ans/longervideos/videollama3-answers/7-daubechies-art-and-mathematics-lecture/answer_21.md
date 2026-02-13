@@ -1,0 +1,1 @@
+Professor Benoît Bazin explains that Saint-Gobain focuses on three main areas: energy efficiency, sustainability, and digitalization.

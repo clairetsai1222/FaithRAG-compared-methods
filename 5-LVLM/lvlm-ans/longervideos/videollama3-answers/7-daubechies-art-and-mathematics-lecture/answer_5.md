@@ -1,0 +1,1 @@
+She worked on image analysis for art conservation, including distinguishing original paintings from copies and creating 'virtual' reconstructions of damaged panels.

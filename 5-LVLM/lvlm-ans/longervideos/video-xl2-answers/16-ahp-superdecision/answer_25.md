@@ -1,0 +1,1 @@
+In the 20th century, a powerful company was defined by its market share. In the 21st century, it's about how much value you create for your customers and how much value you create for society.

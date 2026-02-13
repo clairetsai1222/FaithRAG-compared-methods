@@ -1,0 +1,1 @@
+The video mentions that 61 million children are out of school, and 250 million children cannot read or write.

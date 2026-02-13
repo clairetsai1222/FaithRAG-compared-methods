@@ -1,0 +1,1 @@
+The FIA has introduced new regulations and initiatives to make these forms of motorsports more accessible and affordable for young drivers.

@@ -1,0 +1,1 @@
+He believes competition is healthy and encourages innovation, but he also acknowledges the need for collaboration to address global challenges.

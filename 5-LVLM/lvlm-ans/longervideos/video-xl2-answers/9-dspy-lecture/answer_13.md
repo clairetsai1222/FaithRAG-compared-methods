@@ -1,0 +1,1 @@
+By using a chain-of-thought reasoning pipeline that allows the LLM to generate intermediate steps and explanations, effectively utilizing its existing knowledge.

@@ -1,0 +1,1 @@
+The 'demonstrate' phase involves providing examples of how to use the model, the 'search' phase focuses on retrieving relevant information from a knowledge base, and the 'predict' phase uses this information to generate an answer.

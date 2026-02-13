@@ -1,0 +1,1 @@
+The vloggers highlight the diversity of street food in China, from spicy Sichuan flavors in Chengdu to delicate Cantonese cuisine in Hong Kong. They emphasize the importance of authenticity and local ingredients in each region's street food scene.

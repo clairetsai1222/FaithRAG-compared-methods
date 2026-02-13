@@ -1,0 +1,1 @@
+Exponent uses a combination of biomechanical modeling and experimental testing to understand how spines with degenerative conditions respond to impact forces.

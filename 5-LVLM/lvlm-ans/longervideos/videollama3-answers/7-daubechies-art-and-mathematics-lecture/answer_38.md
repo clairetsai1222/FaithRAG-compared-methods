@@ -1,0 +1,1 @@
+Benoit Bazin explains that the 'Marshall Plan' for building retrofitting aims to stimulate investment in energy-efficient technologies, similar to how the original Marshall Plan revitalized Europe after World War II.

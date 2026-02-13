@@ -1,0 +1,1 @@
+Bezos emphasizes transparency, encourages employees to speak up, and rewards those who challenge assumptions.

@@ -1,0 +1,1 @@
+While the video doesn't explicitly address this, it's implied that longer trades would accumulate more fees due to the continuous nature of fee accumulation.

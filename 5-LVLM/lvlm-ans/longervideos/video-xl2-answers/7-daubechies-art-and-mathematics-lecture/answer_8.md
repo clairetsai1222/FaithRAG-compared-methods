@@ -1,0 +1,1 @@
+He used a combination of digital imaging techniques, including color remapping and pattern recognition algorithms.

@@ -1,0 +1,1 @@
+The video mentions that some brokers are known for "silly donations," rollover costs, and spread fluctuations. These practices can be detrimental to traders and contribute to their negative reputation.

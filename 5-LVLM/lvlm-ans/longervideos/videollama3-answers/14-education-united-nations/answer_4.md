@@ -1,0 +1,1 @@
+Jeff Bezos highlights the goals of the Transforming Education Summit, which aims to transform education by fostering collaboration between governments, businesses, and educators. He emphasizes the importance of providing quality education to every child around the world.

@@ -1,0 +1,1 @@
+Intercultural dialogue and understanding are crucial for promoting quality education because they foster respect, tolerance, and appreciation for diverse cultures. This, in turn, creates a more inclusive learning environment where all learners feel valued and supported.

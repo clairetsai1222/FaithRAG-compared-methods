@@ -1,0 +1,1 @@
+The pandemic has disrupted education for millions of children, leading to significant learning loss. The video highlights the need for targeted interventions like catch-up programs and flexible learning models to help students recover lost knowledge.

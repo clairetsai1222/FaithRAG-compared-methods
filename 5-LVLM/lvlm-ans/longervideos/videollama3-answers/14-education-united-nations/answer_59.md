@@ -1,0 +1,1 @@
+He believes that these unconventional meetings, where diverse perspectives are encouraged, lead to more creative solutions.

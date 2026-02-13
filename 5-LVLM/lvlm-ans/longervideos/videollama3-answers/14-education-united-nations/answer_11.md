@@ -1,0 +1,1 @@
+The pandemic has disrupted education globally, affecting literacy rates. Strategies include digital learning platforms and community-based initiatives.

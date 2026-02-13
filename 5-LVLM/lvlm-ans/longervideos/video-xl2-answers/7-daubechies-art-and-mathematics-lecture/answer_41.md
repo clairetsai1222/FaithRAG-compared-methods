@@ -1,0 +1,1 @@
+Rajesh emphasizes that failure is an essential part of entrepreneurship, not something to be feared. He believes that learning from failure and using it as a stepping stone for future success is crucial.

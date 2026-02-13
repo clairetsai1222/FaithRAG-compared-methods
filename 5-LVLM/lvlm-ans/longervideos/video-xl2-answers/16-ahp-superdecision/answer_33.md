@@ -1,0 +1,1 @@
+Decision Lens software was used to analyze data on organ allocation and identify patterns that might lead to bias. By applying the software's analytical tools, UNOS was able to make more equitable decisions by ensuring that factors like age, race, and gender did not unduly influence the allocation process.

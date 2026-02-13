@@ -1,0 +1,1 @@
+Children with disabilities often face barriers in accessing quality education due to lack of accessibility, inadequate support systems, and societal stigma. These challenges can be overcome through inclusive policies, accessible infrastructure, specialized support services, and raising awareness about the importance of inclusive education for all children.

@@ -1,0 +1,1 @@
+The speech emphasizes the importance of departments like production design, costume design, and editing in shaping the show's visual style and storytelling.

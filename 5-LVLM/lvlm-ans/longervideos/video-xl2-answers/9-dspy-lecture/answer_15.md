@@ -1,0 +1,1 @@
+The DSP model was used to analyze the relationship between Newton's laws of motion and their application in modern space exploration. It identified key concepts from both domains, such as force, acceleration, and gravity, and demonstrated how these principles are used in spacecraft design and orbital calculations.

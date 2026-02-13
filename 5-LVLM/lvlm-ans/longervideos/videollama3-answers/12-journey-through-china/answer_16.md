@@ -1,0 +1,1 @@
+The monument symbolizes the city's resilience and strength, representing the spirit of Chongqing during the war.

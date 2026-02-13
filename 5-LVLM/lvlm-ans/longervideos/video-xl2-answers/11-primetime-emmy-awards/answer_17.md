@@ -1,0 +1,1 @@
+He believes it has become more inclusive, recognizing games from various genres and platforms.

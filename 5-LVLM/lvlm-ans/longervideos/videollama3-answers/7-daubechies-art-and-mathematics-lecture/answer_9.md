@@ -1,0 +1,1 @@
+She emphasized a desire to contribute to the preservation and understanding of cultural heritage, highlighting the intrinsic value of art beyond its aesthetic appeal.

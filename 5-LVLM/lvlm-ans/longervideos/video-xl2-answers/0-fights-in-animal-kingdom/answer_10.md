@@ -1,0 +1,1 @@
+Males release sperm directly into the water, while females lay eggs on the ocean floor.

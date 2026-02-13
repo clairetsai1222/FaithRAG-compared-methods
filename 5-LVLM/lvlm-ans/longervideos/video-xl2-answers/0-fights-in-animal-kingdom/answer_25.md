@@ -1,0 +1,1 @@
+Caribou use a combination of celestial cues, such as the position of the sun and stars, and magnetic fields to navigate their migration route.

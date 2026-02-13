@@ -1,0 +1,1 @@
+Jeff Bezos mentions the 'escape system' in Scene 1, which is a safety feature designed to jettison the capsule away from the rocket engine during launch failures. This adds a layer of complexity to the rocket's design and highlights the importance of safety in space exploration.

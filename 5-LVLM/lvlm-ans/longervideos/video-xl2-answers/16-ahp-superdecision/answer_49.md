@@ -1,0 +1,1 @@
+Small differences in performance data can significantly impact player evaluation and strategic decisions in professional sports. For example, a tenth of a second difference in a 40-yard dash time could mean the difference between being drafted by a top team or not. This highlights the importance of accurate and reliable data analysis in sports decision-making.

@@ -1,0 +1,1 @@
+He used mathematical techniques to analyze and restore the original artwork.

@@ -1,0 +1,1 @@
+The speaker mentions energy efficiency and climate change as key challenges.

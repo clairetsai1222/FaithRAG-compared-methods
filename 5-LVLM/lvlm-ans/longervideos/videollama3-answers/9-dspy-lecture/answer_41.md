@@ -1,0 +1,1 @@
+The instructor uses a diagram to illustrate the difference. A 'buy limit' order is executed at or below a specific price, while a 'buy stop' order is executed at or above a specific price.

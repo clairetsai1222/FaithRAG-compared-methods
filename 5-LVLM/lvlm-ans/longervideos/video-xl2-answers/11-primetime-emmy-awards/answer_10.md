@@ -1,0 +1,1 @@
+The trailer shows a young girl finding joy and connection in her new home, highlighting the power of love and acceptance.

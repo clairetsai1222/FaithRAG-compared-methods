@@ -1,0 +1,1 @@
+The vloggers found Chengdu to be more 'normal' compared to Xinjiang, where they experienced a lot of restrictions and scrutiny.

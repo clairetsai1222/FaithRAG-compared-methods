@@ -1,0 +1,1 @@
+The video does not provide a detailed explanation of the process of making 'nang'.

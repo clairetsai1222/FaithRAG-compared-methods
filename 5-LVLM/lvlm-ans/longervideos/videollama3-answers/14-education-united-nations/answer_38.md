@@ -1,0 +1,1 @@
+Jeff Bezos emphasizes the importance of education in fostering global citizenship and a sense of shared responsibility for the future of the planet. He highlights the role of education in empowering individuals to become active participants in addressing global challenges and promoting sustainable development.

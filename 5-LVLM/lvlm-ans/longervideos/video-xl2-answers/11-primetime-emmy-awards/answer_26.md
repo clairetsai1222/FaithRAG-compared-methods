@@ -1,0 +1,1 @@
+It suggests a growing collaboration and influence between gaming and other forms of media, with games potentially inspiring new artistic expressions in various formats.

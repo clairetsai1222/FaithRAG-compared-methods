@@ -1,0 +1,1 @@
+The virtual aging process involved digitally altering the colors and textures of the original painting to simulate its appearance after centuries of aging. The rejuvenation process used color remapping techniques to restore the original colors and details, making the painting look as it would have appeared in its prime.

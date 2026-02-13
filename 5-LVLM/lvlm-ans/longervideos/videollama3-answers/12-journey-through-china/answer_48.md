@@ -1,0 +1,1 @@
+Verstappen and Norris are known for their intense on-track rivalry, which adds an extra layer of excitement to their races. Their competitive spirit pushes them to perform at their best, leading to thrilling moments and unexpected outcomes. This rivalry not only captivates fans but also contributes to the overall drama and unpredictability of Formula 1 racing.

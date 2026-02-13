@@ -1,0 +1,1 @@
+ATDs are used to simulate human bodies in crash tests, allowing researchers to study the forces experienced by different body parts and assess injury risk.

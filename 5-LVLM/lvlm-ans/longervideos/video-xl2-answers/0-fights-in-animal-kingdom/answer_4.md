@@ -1,0 +1,1 @@
+Humboldt penguins face the challenge of strong currents that make it difficult to swim out to sea. They overcome this by using their flippers to propel themselves quickly and efficiently, allowing them to reach deeper waters where they can find food.

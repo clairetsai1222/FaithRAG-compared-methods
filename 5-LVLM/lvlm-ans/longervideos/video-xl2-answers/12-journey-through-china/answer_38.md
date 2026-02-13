@@ -1,0 +1,1 @@
+The video highlights the introduction of new technologies like the Halo safety device and the use of AI in driver performance analysis, emphasizing their impact on the sport's competitiveness.

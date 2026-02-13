@@ -1,0 +1,1 @@
+This transition allows organizations to continuously update their plans and prioritize decisions based on real-time data and changing circumstances.

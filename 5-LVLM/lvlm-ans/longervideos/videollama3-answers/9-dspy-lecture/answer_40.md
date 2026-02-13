@@ -1,0 +1,1 @@
+He recommends aiming for 30 days or more of consistent profits to overcome short-term volatility and ensure sustainable growth.

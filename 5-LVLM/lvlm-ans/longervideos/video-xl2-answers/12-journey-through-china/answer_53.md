@@ -1,0 +1,1 @@
+The FIA Formula 2 Championship provides a platform for young drivers to gain experience, showcase their skills, and attract the attention of Formula 1 teams. Champions like Gabriele Bortoleto have used this opportunity to transition into Formula 1, highlighting its importance as a pathway to higher-level racing.

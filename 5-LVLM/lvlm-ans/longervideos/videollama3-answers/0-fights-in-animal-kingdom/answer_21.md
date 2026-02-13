@@ -1,0 +1,1 @@
+The narrator explains that hippos have a complex social structure. They form close-knit family groups, and the new calf is gradually accepted by the group through gentle nudges and interactions. This integration process ensures the safety of the calf while maintaining the group's harmony.

@@ -1,0 +1,1 @@
+To create an AHP hierarchy in SuperDecisions, you first define the goal at the top level. Then, you add criteria below the goal and alternatives below each criterion. You can also add sub-criteria and sub-alternatives as needed to refine the decision-making process.

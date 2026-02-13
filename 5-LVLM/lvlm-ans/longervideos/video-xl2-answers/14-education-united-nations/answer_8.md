@@ -1,0 +1,1 @@
+The OIC is a global organization that represents the interests of Muslim countries and promotes Islamic values, including education.

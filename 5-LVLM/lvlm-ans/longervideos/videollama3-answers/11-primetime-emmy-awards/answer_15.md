@@ -1,0 +1,1 @@
+The comments from the cast of 'Cheers' illustrate the lasting impact of a successful television show on its actors by highlighting how they still feel the effects years later. The actors express their continued connection to the show and its characters, indicating that the experience of being part of a beloved series can have a lasting impact on their lives.

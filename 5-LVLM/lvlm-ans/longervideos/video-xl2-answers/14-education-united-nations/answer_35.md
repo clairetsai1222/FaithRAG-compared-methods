@@ -1,0 +1,1 @@
+Education equips individuals with the skills and knowledge needed for productive jobs, leading to increased productivity and economic growth.

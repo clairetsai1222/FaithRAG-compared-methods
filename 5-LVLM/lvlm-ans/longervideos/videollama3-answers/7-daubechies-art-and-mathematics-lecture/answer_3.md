@@ -1,0 +1,1 @@
+Charlotte Caspers explains that x-ray fluorescence revealed a hidden portrait beneath the surface of Van Gogh's painting 'Patch of Grass,' showing it was actually created during his Paris period, not the Nuenen period as previously thought.

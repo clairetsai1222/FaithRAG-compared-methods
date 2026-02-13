@@ -1,0 +1,1 @@
+He believes that media should be independent and unbiased, free from political influence.

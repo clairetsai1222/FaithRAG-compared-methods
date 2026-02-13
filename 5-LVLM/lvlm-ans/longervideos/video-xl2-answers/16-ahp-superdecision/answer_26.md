@@ -1,0 +1,1 @@
+Trust is a critical factor in the decision-making process. Companies need to trust that their data will be secure and protected when moving to the cloud, especially with sensitive information like financial data.

@@ -1,0 +1,1 @@
+1. The process is the same, but you need to specify a sub-criteria model in the 'Model' menu.

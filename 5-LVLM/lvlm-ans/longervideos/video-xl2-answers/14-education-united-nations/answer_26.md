@@ -1,0 +1,1 @@
+Education systems can be made more resilient by incorporating flexible learning models, such as online and hybrid approaches, to adapt to unexpected disruptions.

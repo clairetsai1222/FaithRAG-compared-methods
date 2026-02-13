@@ -1,0 +1,1 @@
+Chengdu was described as a more relaxed and welcoming city, with people being friendly and open to them. In contrast, Xinjiang was portrayed as more restrictive and controlled, with less interaction between locals and foreigners.

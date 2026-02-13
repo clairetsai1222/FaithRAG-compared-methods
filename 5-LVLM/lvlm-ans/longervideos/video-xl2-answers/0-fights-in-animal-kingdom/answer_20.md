@@ -1,0 +1,1 @@
+The muskox's horns proved to be a formidable defense against the wolves' attacks, and the wolves eventually retreated.

@@ -1,0 +1,1 @@
+They were surprised by the extreme heat and the lack of air conditioning in their hotel.

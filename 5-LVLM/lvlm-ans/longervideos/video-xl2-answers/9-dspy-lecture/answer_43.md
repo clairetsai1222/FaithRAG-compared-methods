@@ -1,0 +1,1 @@
+Trade Nation's ability to track and analyze trading performance over time, allowing traders to identify patterns and optimize their strategies.

@@ -1,0 +1,4 @@
+1. **Heat Shield Design**: Developing a heat shield that can withstand the intense re-entry forces is crucial. NASA's approach involves using ablative materials that burn away to protect the rocket.
+2. **Re-entry Dynamics**: The video explains the challenges of re-entry, including managing heat and maintaining structural integrity. New Glenn utilizes a more gradual re-entry trajectory to minimize stress on the rocket.
+3. **Landing Precision**: Achieving a soft landing after re-entry is complex due to atmospheric conditions. New Glenn employs a sophisticated guidance system and thrusters for precise landing.
+4. **Cost Efficiency**: Reusability aims to reduce launch costs

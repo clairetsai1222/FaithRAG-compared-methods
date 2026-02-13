@@ -1,0 +1,1 @@
+He emphasizes investing in companies that are 'building something new' and 'pushing the boundaries of what's possible,' suggesting a preference for innovation and risk-taking.

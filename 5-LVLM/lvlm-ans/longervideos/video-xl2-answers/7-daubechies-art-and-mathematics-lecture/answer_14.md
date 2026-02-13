@@ -1,0 +1,1 @@
+The challenge lies in the lack of orientation information for each fragment. Circular harmonics, a mathematical technique, were used to analyze the fragments' shapes and identify their original orientation by comparing them to a database of known fresco images.

@@ -1,0 +1,1 @@
+He believes that regulation should be based on data and evidence, not just on fear. He argues that excessive regulation can stifle innovation and that a more data-driven approach would lead to better outcomes.

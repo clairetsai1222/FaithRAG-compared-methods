@@ -1,0 +1,1 @@
+The AHP helps organizations systematically evaluate and prioritize competing demands for resources, ensuring that decisions are based on clear criteria and trade-offs.

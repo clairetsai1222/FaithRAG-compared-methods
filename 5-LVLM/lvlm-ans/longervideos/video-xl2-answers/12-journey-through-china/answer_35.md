@@ -1,0 +1,1 @@
+The FIA considers social media and fan engagement when selecting the 'Action of the Year' winner.

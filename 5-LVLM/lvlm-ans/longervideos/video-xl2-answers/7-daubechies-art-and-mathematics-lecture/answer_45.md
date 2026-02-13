@@ -1,0 +1,1 @@
+The '131' method involves identifying a problem, assigning it to three individuals, and having them work on it independently. This approach fosters collaboration, encourages individual responsibility, and allows for the development of leadership skills within a team.

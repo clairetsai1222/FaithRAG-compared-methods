@@ -1,0 +1,1 @@
+Graph neural networks can learn the relationships between different nodes in a graph, allowing for more accurate and efficient retrieval of relevant information from large datasets.

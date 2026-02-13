@@ -1,0 +1,1 @@
+Episodic planning focuses on specific, one-time decisions, while continuous planning involves ongoing monitoring and adjustments based on changing circumstances. This shift requires tools to adapt from static evaluations to dynamic simulations that can handle real-time data and evolving scenarios.

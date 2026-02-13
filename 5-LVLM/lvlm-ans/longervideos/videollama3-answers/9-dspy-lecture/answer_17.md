@@ -1,0 +1,1 @@
+The 'infer-retrieve-rank' system is a three-step process: infer labels, retrieve relevant labels from a knowledge base, and rank the labels based on their relevance.

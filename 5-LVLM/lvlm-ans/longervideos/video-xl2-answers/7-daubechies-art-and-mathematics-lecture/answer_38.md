@@ -1,0 +1,1 @@
+The 'Marshall Plan' aims to provide financial support for retrofitting buildings with energy-efficient technologies, promoting sustainable development and reducing carbon emissions.

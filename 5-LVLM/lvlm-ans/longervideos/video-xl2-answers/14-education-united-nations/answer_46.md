@@ -1,0 +1,1 @@
+He emphasizes the importance of data analysis while acknowledging that intuition is crucial for making decisions, especially in complex situations.

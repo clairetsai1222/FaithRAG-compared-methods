@@ -1,0 +1,1 @@
+It revealed the presence of cobalt blue in a previously thought-to-be empty space, suggesting a hidden layer beneath.

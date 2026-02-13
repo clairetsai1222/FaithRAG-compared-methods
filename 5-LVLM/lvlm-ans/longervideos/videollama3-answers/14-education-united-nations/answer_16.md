@@ -1,0 +1,4 @@
+1. Utilize technology: Leverage social media, mobile apps, and other digital platforms to reach marginalized populations with information about the SDGs.
+2. Collaborate with local partners: Partner with local NGOs, community leaders, and grassroots organizations to better understand the needs and challenges of marginalized communities and tailor interventions accordingly.
+3. Engage in participatory approaches: Involve marginalized populations in the planning, implementation, and monitoring of projects to ensure their voices are heard and their needs are addressed.
+4. Address power dynamics: Recognize and address power imbalances that may exist between NGOs and local communities, ensuring that decision-making processes are inclusive and

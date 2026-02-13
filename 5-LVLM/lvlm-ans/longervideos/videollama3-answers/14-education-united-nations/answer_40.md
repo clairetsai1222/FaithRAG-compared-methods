@@ -1,0 +1,1 @@
+He emphasizes the importance of maintaining a childlike curiosity, embracing change, and never losing the excitement of discovery.

@@ -1,0 +1,1 @@
+Nang is a traditional Xinjiang bread made from wheat flour, butter, and sometimes raisins or other fruits. It's cooked on a flat, round griddle called a 'tawa' over an open flame. The dough is rolled out into thin circles, placed on the griddle, and pressed down with a wooden paddle to ensure even cooking. The bread is then flipped once golden brown on both sides.

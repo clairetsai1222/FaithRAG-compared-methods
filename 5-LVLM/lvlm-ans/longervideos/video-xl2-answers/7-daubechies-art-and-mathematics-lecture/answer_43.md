@@ -1,0 +1,1 @@
+'Curious listening' involves actively seeking out diverse perspectives and information, even when they challenge one's own beliefs. This approach fosters innovation and prevents groupthink, which is crucial for entrepreneurs who need to consider a wide range of possibilities and solutions.

@@ -1,0 +1,1 @@
+Tech refers to the use of data and technology to drive decision-making. An example is the 'Data-Driven Decision Making' program, where data from various sources informs strategic decisions.

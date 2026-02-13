@@ -1,0 +1,1 @@
+Both vloggers express their amazement at the abundance and variety of goods in the Grand Bazaar. The woman mentions the sheer number of shops and items, while the man highlights the vibrant atmosphere and unique products like traditional jewelry and handicrafts.

@@ -1,0 +1,1 @@
+The user interface displays a graph with nodes representing prompts, responses, and reasoning steps. Users can interact by clicking on nodes to view detailed information about the associated LLM output. The interface allows users to customize their reasoning pathways, select LLMs for specific tasks, and explore various models and outputs.

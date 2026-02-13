@@ -1,0 +1,1 @@
+Tänak emphasizes that while both rally and F1 drivers face immense pressure, the stakes are higher in F1 due to its global nature. He highlights the intense media scrutiny and constant need for perfection in F1, contrasting it with the more personal challenges faced by rally drivers.

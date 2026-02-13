@@ -1,0 +1,1 @@
+They offer rebates to customers who choose their energy-efficient solutions.

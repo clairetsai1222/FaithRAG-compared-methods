@@ -1,0 +1,1 @@
+The speaker explains that LLMs struggle with understanding the task context within a lengthy text, leading to poor performance.

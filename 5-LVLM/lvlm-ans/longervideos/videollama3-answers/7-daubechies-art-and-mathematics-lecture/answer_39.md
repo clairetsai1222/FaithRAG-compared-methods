@@ -1,0 +1,1 @@
+Benoît Bazin explains that the cost savings from reduced energy consumption outweigh the initial investment in renovations, making them financially viable.

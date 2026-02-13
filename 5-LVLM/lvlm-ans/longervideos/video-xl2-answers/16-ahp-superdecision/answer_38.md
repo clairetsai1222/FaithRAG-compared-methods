@@ -1,0 +1,1 @@
+Decision Lens software allows stakeholders to input their preferences and priorities, which are then visualized in a network diagram. This visualization helps identify areas of agreement and disagreement, enabling stakeholders to engage in constructive dialogue and reach consensus on the best course of action.

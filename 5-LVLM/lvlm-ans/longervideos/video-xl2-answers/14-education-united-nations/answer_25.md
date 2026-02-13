@@ -1,0 +1,1 @@
+The International Finance Facility for Education (IFFEd) is a promising mechanism that leverages private capital to finance education projects in developing countries. By providing low-interest loans and grants, IFFEd aims to bridge the funding gap and support the implementation of education programs.

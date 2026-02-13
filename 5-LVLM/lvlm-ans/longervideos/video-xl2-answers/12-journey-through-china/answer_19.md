@@ -1,0 +1,1 @@
+They found that street food in the north was more spicy, while in the south it was sweeter.

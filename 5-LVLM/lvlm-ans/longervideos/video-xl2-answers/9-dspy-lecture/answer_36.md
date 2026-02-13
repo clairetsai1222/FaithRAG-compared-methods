@@ -1,0 +1,1 @@
+The video explains that LLMs often struggle with understanding the context and relationships between different sections of text, leading to inaccurate or irrelevant responses.

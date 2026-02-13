@@ -1,0 +1,1 @@
+The video demonstrates how DSPy can be used to solve an extreme multi-label classification problem by using a large dataset of 10,000 labels. The model is trained on this dataset and then used to predict the labels for new data.

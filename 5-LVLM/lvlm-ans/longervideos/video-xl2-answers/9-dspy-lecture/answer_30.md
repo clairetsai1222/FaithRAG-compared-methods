@@ -1,0 +1,1 @@
+Graph theory can be used to model the relationships between different components of an AI pipeline, such as LLMs and retrieval models. This allows for a more efficient and optimized approach by identifying the most critical nodes and edges that contribute to overall performance.

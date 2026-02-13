@@ -1,0 +1,1 @@
+He believes humans are inherently good and that technology can be used to enhance human potential, leading him to prioritize ethical considerations in his business practices.

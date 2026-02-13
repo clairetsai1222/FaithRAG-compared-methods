@@ -1,0 +1,1 @@
+The project aimed to create a virtual representation of the missing panel, allowing viewers to experience the complete artwork and understand its historical context.

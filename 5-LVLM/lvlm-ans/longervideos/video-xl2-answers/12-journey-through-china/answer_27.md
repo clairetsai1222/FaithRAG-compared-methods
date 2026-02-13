@@ -1,0 +1,1 @@
+The racing season was delayed due to the pandemic, but technological advancements allowed for virtual races and training sessions.

@@ -1,0 +1,1 @@
+The Game Awards often feature performances by musicians and artists, showcasing the intersection of gaming with music and other artistic disciplines. Figures like Snoop Dogg and Christopher Tin have been known to participate in these events, bringing a diverse range of talents and experiences to the stage.

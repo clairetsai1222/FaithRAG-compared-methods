@@ -1,0 +1,1 @@
+The video suggests using historical data to backtest strategies and evaluate their performance under different position sizing scenarios.

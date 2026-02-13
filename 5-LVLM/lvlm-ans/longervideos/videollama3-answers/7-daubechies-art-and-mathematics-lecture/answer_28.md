@@ -1,0 +1,1 @@
+The video highlights Saint-Gobain's global network of 190 sites, each with a dedicated sustainability officer. This decentralized approach ensures that sustainability is integrated into all aspects of the company's operations, from research and development to manufacturing and customer service.

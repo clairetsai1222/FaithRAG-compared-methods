@@ -1,0 +1,1 @@
+A 'buy limit' order is triggered when the price reaches a specific level, while a 'buy stop' order is triggered when the price falls below a certain level.

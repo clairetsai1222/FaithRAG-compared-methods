@@ -1,0 +1,1 @@
+The clownfish gains protection from predators by residing within the anemone's stinging tentacles, while the anemone benefits from increased water circulation and potential food brought by the fish.

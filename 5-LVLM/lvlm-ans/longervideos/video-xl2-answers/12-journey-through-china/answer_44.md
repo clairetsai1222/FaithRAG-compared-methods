@@ -1,0 +1,1 @@
+The FIA's presence in Africa for the first time signifies a significant shift towards inclusivity and global representation in motorsports. It highlights the growing interest and talent in Africa, opening up new opportunities for African drivers to compete on an international level.

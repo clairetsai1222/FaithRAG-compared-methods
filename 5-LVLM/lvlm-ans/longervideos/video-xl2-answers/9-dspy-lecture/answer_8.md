@@ -1,0 +1,1 @@
+Signatures in DSPy are flexible and can be adapted to different tasks, while traditional hard-coded prompts are static and inflexible.

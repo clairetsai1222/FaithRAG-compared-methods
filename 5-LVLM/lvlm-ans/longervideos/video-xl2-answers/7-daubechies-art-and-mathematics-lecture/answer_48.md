@@ -1,0 +1,1 @@
+Exponent uses a combination of medical imaging, biomechanical modeling, and expert testimony to analyze the cause of an injury.

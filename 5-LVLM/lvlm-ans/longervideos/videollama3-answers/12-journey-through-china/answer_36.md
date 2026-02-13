@@ -1,0 +1,1 @@
+The partnership is highlighted as a key factor in Jaguar's success, showcasing their collaboration and innovative approach to the championship.

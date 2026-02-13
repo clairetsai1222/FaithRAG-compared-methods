@@ -1,0 +1,1 @@
+He believes that the benefits of AI outweigh the risks, emphasizing its potential to solve global problems and improve lives.

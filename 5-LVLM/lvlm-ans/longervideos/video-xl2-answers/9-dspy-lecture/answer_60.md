@@ -1,0 +1,1 @@
+By comparing the average profit per trade and the average number of trades per day for different target placement strategies, traders can identify which strategy yields better results.

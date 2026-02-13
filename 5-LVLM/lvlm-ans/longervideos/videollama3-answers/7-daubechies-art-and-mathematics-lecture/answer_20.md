@@ -1,0 +1,1 @@
+The project aimed to create a digital archive of the artwork, allowing for its preservation and accessibility beyond physical limitations.

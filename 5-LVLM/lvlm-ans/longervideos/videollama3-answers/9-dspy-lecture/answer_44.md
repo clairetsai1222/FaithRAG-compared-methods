@@ -1,0 +1,1 @@
+The 'ranging market' is characterized by a high degree of price consolidation, where the market remains within a defined range without significant upward or downward trends.

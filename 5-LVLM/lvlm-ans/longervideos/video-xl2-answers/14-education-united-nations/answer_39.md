@@ -1,0 +1,1 @@
+His experience working at NASA, where he learned to break down complex problems into smaller, manageable parts.

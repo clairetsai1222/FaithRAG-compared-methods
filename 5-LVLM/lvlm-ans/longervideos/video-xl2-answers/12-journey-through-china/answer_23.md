@@ -1,0 +1,1 @@
+Tea is a significant part of Chinese culture, with various types of tea consumed for different occasions and social contexts. Green tea is often enjoyed during formal gatherings, while black tea is popular in casual settings. The preparation and consumption of tea involve specific rituals, such as the traditional tea ceremony, which emphasizes harmony, respect, and mindfulness.

@@ -1,0 +1,1 @@
+The UN is actively advocating for the rights of Afghan girls to access education, urging the Taliban to reverse their restrictions.

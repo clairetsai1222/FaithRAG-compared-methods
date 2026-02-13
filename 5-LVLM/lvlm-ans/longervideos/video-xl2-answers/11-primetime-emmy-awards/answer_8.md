@@ -1,0 +1,1 @@
+The awards show featured a diverse group of presenters, including individuals from various ethnic backgrounds and genders.

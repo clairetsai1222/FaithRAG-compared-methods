@@ -1,0 +1,1 @@
+UNOS used the software to analyze and prioritize organ allocation based on various criteria, ensuring that organs were distributed fairly and efficiently.

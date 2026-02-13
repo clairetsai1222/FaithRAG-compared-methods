@@ -1,0 +1,1 @@
+'Lost in the Middle' refers to the phenomenon where LLMs struggle to maintain coherence and understanding of long texts, often losing context or getting sidetracked by irrelevant information.

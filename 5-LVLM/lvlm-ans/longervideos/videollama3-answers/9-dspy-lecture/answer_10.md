@@ -1,0 +1,1 @@
+The video mentions that DSPy can be used to automatically fine-tune a language model on a specific dataset, improving its performance for tasks related to that data.

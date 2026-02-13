@@ -1,0 +1,1 @@
+Bezos attributes his success in the tech industry to his background in physics, emphasizing the importance of thinking like a physicist and approaching challenges with a scientific mindset.

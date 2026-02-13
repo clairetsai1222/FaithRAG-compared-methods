@@ -1,0 +1,1 @@
+[0:31.8 - 0:40.2] 'Dumb donation' refers to making donations to a charity based on emotional impulses or trends, rather than careful consideration of the charity's effectiveness and impact.

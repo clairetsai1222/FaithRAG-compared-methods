@@ -1,0 +1,1 @@
+He suggests using the '50/50 rule,' where entrepreneurs should be willing to bet 50% of their time and resources on a potential opportunity.

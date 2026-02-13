@@ -1,0 +1,1 @@
+Jeff Bezos emphasizes the importance of speaking up and challenging assumptions within Amazon, even if it means going against the CEO. This encourages transparency and fosters a culture where employees feel comfortable sharing their perspectives.

@@ -1,0 +1,1 @@
+The success of 'League of Legends' and its adaptation into a critically acclaimed Netflix series demonstrates the potential for games to transcend their original medium and become successful in other formats. This trend highlights the increasing importance of cross-platform storytelling and the blurring lines between traditional gaming and other forms of entertainment.

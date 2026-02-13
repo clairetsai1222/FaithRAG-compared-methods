@@ -1,0 +1,1 @@
+Mother bears face challenges such as competition from other bears, the need to protect their cubs, and the risk of being attacked by wolves.

@@ -1,0 +1,1 @@
+Bezos emphasizes that customer obsession is the core of Amazon's success. He believes in listening to customers, anticipating their needs, and constantly improving the shopping experience. This approach has led to Amazon's dominance in e-commerce and its expansion into other areas like cloud computing and artificial intelligence.

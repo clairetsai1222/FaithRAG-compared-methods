@@ -1,0 +1,1 @@
+By introducing a new programming model that abstracts RAG pipelines as text transformation graphs, DSPy allows for automatic optimization of these pipelines using a self-improving pipeline optimizer.

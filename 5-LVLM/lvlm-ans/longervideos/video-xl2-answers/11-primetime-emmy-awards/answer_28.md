@@ -1,0 +1,1 @@
+The trailers for 'Dragon's Dogma 2: On the Beach' and 'Final Fantasy VII Remake Part II' suggest these games will be highly anticipated.

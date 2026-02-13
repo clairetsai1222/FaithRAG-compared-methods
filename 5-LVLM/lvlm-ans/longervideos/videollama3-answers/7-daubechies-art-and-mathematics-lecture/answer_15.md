@@ -1,0 +1,1 @@
+The 'Munt Lab' was a collaborative effort between the Munt Museum, Columbia University, and IBM. It focused on developing innovative methods for image analysis and reconstruction.

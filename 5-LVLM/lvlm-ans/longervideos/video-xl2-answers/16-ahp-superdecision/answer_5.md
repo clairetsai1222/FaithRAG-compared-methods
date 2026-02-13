@@ -1,0 +1,1 @@
+By adjusting the weights of the criteria.

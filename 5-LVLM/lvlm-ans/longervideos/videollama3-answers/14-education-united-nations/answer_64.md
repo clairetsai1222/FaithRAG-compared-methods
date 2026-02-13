@@ -1,0 +1,1 @@
+He believes that regulation should be a 'lens' rather than a 'barrier' to innovation, suggesting that it should guide and support rather than hinder progress.

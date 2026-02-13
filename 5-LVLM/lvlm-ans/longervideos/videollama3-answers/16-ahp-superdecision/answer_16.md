@@ -1,0 +1,1 @@
+The process involves creating nodes for the goal, criteria, and alternatives. Then, compare each node to the one above it in the hierarchy, assigning priorities. This results in global priorities for all nodes, including alternatives.

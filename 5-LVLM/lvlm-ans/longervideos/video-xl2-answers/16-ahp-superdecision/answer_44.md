@@ -1,0 +1,1 @@
+AHP provides a structured framework for evaluating complex decisions by breaking them down into manageable criteria and sub-criteria. This allows organizations to systematically assess the impact of different options on various factors, leading to more informed and strategic decisions.

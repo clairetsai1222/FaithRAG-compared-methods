@@ -1,0 +1,1 @@
+The two phases are: 1) Building the decision model, and 2) Running the decision model.

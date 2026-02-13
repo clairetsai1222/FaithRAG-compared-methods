@@ -1,0 +1,1 @@
+It allows for more nuanced and engaging storytelling, as opposed to the limited attention spans of traditional media formats.

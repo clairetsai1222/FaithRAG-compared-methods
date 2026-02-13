@@ -1,0 +1,1 @@
+Xinjiang's unique identity is shaped by a blend of Chinese, Turkic, and Islamic influences.

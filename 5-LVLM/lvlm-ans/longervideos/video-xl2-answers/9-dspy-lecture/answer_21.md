@@ -1,0 +1,1 @@
+Directed acyclic graphs are important because they allow for efficient data flow and processing, enabling complex algorithms to be executed more quickly.

@@ -1,0 +1,1 @@
+LangChain excels in handling complex queries by breaking them down into smaller, manageable parts. However, it may struggle with tasks requiring a deeper understanding of the domain or context. LangGraph, on the other hand, is better suited for tasks that require a broader understanding of the domain and context but might be less effective at handling complex queries.

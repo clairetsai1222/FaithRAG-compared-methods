@@ -1,0 +1,1 @@
+Saint-Gobain focuses on reducing their carbon footprint, increasing the use of renewable energy sources, and developing sustainable products.

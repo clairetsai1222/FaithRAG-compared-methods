@@ -1,0 +1,1 @@
+Exponent utilizes a variety of evidence to reconstruct the mechanism of an injury, including medical imaging data, biomechanical models, and crash test data.

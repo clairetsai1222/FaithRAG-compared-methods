@@ -1,0 +1,1 @@
+Chimpanzees communicate and coordinate their roles through a complex system of vocalizations, gestures, and facial expressions. They use specific calls to signal their intentions and maintain constant visual contact with each other to ensure coordination. This synchronized behavior allows them to effectively work together as a team during hunting expeditions.

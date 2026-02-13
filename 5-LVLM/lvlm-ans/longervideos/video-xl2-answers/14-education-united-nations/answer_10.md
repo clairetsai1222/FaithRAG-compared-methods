@@ -1,0 +1,1 @@
+The 'Giga initiative' is a global effort to provide every child with access to the internet by 2030. It aims to bridge the digital divide in education by ensuring that all children, regardless of their location or circumstances, have equal access to online learning resources and opportunities.

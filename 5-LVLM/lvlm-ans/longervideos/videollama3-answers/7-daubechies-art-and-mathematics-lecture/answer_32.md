@@ -1,0 +1,1 @@
+Saint-Gobain reorganized into five global business units, each focusing on a specific market.

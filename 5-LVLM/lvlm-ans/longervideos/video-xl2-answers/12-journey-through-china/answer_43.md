@@ -1,0 +1,1 @@
+By investing in grassroots programs, the FIA fosters a strong foundation for future talent development and ensures that motorsports remains accessible to a wider range of participants. This approach helps create a sustainable pipeline of skilled drivers and promotes the sport's growth on a global scale.

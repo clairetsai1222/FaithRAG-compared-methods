@@ -1,0 +1,1 @@
+The fight is intense, with the ibex locking horns and pushing against each other.

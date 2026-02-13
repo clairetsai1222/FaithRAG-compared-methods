@@ -1,0 +1,1 @@
+The video showcases the vibrant local culture, traditional attire, and customs, highlighting the positive impact of tourism on cultural preservation.

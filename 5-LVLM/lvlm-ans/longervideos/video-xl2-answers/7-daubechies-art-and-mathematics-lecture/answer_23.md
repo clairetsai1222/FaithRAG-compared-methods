@@ -1,0 +1,1 @@
+It affects their ability to hear students and communicate effectively.

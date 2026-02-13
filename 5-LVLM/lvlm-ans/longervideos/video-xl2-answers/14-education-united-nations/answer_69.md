@@ -1,0 +1,1 @@
+He prioritizes his time and energy by focusing on the most important tasks, using technology to delegate less critical responsibilities, and taking breaks to recharge.

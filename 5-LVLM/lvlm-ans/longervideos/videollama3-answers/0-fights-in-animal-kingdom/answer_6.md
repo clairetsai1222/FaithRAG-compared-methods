@@ -1,0 +1,1 @@
+The male giant cuttlefish uses its blue color to attract females, and the female lays eggs that the male guards.

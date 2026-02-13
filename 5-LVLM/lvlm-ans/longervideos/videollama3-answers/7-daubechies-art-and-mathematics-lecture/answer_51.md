@@ -1,0 +1,1 @@
+Catherine Corrigan explains that they utilize a machine learning approach to analyze CT scans and identify patterns that distinguish individuals with degenerative conditions from those without. This allows them to focus on the specific biomechanical properties of the spine that contribute to injury tolerance in the presence of pre-existing conditions.

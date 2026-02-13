@@ -1,0 +1,1 @@
+The video showcases army ants' highly organized hunting tactics. They form a line, led by a scout ant, and work together to overwhelm their prey. When encountering obstacles like fallen branches or gaps, they use their collective strength to bridge the gap or move the obstacle aside. This demonstrates their remarkable teamwork and adaptability in overcoming challenges.

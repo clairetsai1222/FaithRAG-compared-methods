@@ -1,0 +1,1 @@
+The monument commemorates the 1949 liberation of Chongqing by the People's Liberation Army, marking a significant turning point in Chinese history.

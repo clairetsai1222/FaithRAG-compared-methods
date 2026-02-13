@@ -1,0 +1,1 @@
+The video emphasizes the importance of understanding and verifying information. Relying solely on external sources can lead to blind following, potentially causing significant losses.

@@ -1,0 +1,1 @@
+The video highlights funding sources like the IKEA Foundation, which contributes $20 million to support 'Education Cannot Wait' in conflict zones.

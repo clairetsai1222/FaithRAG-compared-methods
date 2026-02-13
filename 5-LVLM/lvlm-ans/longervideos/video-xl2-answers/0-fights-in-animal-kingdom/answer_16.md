@@ -1,0 +1,1 @@
+Puffin parents face the challenge of finding enough fish to feed their chicks, as declining fish numbers have made it difficult for them to provide adequate nutrition.

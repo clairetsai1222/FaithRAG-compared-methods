@@ -1,0 +1,1 @@
+Yes, the trailers showcase more realistic graphics, improved lighting effects, and enhanced character models.

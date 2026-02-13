@@ -1,0 +1,1 @@
+She emphasized the importance of understanding art beyond its visual appearance, recognizing the role of mathematics in uncovering hidden details and preserving cultural heritage.

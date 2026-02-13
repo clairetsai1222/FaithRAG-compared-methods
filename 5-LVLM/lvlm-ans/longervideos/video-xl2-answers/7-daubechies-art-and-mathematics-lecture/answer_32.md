@@ -1,0 +1,1 @@
+They shifted from a linear model to a circular economy model, focusing on resource recovery and reuse.

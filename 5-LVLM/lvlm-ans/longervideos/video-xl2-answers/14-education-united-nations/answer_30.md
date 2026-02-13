@@ -1,0 +1,1 @@
+Education can empower girls and women by providing them with knowledge, skills, and opportunities to participate in society. It can help break down gender stereotypes by challenging traditional roles and expectations placed on them.

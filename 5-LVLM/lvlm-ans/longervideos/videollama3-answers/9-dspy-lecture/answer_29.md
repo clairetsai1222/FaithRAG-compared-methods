@@ -1,0 +1,1 @@
+The DSP methodology allows LLMs to learn from demonstrations, search for relevant information, and predict outputs. This process enables the LLM to understand the desired behavior and generate accurate responses to complex queries.

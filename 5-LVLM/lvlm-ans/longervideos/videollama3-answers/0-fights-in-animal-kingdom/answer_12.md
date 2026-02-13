@@ -1,0 +1,1 @@
+The video mentions that Eden's whales have learned to hunt birds for food instead of fish, showcasing their adaptability in the face of environmental changes.

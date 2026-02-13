@@ -1,0 +1,1 @@
+Flying fish can swim at high speeds and leap out of the water to escape predators.

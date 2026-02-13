@@ -1,0 +1,1 @@
+Mathematics is used in art conservation for tasks such as image reconstruction, color remapping, and identifying the provenance of artworks.

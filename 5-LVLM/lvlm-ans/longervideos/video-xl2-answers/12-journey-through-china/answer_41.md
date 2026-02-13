@@ -1,0 +1,1 @@
+It signifies a shift towards greater inclusivity and recognition of women's contributions to the sport.

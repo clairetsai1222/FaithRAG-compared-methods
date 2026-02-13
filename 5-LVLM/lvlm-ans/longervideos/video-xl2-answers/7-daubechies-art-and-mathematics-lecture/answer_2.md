@@ -1,0 +1,1 @@
+Circular harmonics helped identify matching fragments by analyzing their shape and orientation, even when the original fresco was heavily damaged.

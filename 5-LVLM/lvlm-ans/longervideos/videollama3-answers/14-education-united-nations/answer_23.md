@@ -1,0 +1,1 @@
+The video explains that Education Cannot Wait acts as a catalyst for development assistance by advocating for the inclusion of education in humanitarian funding, ensuring that schools and education infrastructure are restored after disasters.

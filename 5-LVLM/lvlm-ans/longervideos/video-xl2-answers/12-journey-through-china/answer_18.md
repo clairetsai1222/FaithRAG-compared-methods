@@ -1,0 +1,1 @@
+The video shows the couple's daughter, who is only 10 years old, participating in the Chinese New Year celebration and learning about traditional customs. This highlights the importance of passing down cultural traditions to future generations.

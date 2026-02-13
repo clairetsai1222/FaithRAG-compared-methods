@@ -1,0 +1,1 @@
+It uses a network of youth leaders who are trained to train other youth leaders, creating a ripple effect.

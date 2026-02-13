@@ -1,0 +1,1 @@
+The rule suggests that if the difference between two options is less than $100, it's not worth making a decision. This simplifies choices by focusing on significant differences rather than minor ones.

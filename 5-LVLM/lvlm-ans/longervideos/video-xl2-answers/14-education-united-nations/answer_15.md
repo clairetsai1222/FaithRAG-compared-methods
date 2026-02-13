@@ -1,0 +1,1 @@
+The video mentions that young girls are often forced to drop out of school to collect water, which can lead to health problems and hinder their education.

@@ -1,0 +1,1 @@
+Journalists can use their platform to raise awareness about social causes by writing articles, conducting interviews, and using social media to share information and engage with a wider audience.

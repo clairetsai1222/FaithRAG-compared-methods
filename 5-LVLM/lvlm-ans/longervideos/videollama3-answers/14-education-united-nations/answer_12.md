@@ -1,0 +1,1 @@
+Jeff Bezos suggests governments should invest in teacher training and incentivize individuals to become teachers. He also emphasizes the importance of providing teachers with the tools and resources they need to be successful.

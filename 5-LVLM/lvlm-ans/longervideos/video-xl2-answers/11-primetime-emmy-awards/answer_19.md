@@ -1,0 +1,1 @@
+The video suggests that the nominees for Game of the Year tend to be a mix of established franchises and new titles, with a focus on high-quality storytelling and immersive worlds.

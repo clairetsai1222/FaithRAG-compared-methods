@@ -1,0 +1,1 @@
+The Game Awards showcases the integration of music and art within gaming, as evidenced by the presence of renowned musicians like Snoop Dogg and Christopher Tin. This highlights how gaming has become a platform for diverse artistic expression beyond just gameplay mechanics.

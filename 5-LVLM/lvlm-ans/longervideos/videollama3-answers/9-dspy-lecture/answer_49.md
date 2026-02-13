@@ -1,0 +1,1 @@
+The speaker explains that a doji candle is a price movement where the open and close prices are nearly identical, indicating indecision in the market. It's significant as it can signal potential reversals or continuations in the trend.

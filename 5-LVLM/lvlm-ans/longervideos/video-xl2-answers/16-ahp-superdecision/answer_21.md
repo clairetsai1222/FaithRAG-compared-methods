@@ -1,0 +1,1 @@
+The inconsistency report highlights inconsistencies in the judgments, allowing users to identify and correct them for more accurate decision-making.

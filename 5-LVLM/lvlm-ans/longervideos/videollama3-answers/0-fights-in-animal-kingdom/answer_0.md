@@ -1,0 +1,1 @@
+Flying fish have evolved to be able to fly short distances out of the water. They can leap high into the air and glide using their fins as wings, making it difficult for predators to catch them.

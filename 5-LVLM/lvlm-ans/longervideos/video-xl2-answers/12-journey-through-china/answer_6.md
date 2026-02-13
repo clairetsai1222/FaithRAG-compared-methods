@@ -1,0 +1,1 @@
+The culinary scene in Ürümqi showcases a diverse range of dishes, including traditional Chinese cuisine like dumplings and noodles, as well as local specialties such as horse milk tea. The video highlights the use of fresh ingredients, traditional cooking methods, and the unique flavors of the region's cuisine.

@@ -1,0 +1,1 @@
+The internet has disrupted the traditional business model of newspapers, leading to a decline in print revenue. The Washington Post has adapted by focusing on digital content and subscription-based models.

@@ -1,0 +1,1 @@
+Dr. Smith mentions that UNOS utilized the AHP and Decision Lens software to optimize organ allocation, resulting in a significant reduction of deaths on waiting lists.

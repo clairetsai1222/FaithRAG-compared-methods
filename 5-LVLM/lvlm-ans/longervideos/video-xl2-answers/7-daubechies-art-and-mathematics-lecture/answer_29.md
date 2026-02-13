@@ -1,0 +1,1 @@
+Saint-Gobain has implemented low-carbon initiatives in their manufacturing processes, such as using renewable energy sources and reducing waste.

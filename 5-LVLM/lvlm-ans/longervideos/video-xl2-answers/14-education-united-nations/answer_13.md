@@ -1,0 +1,1 @@
+The crisis in foundational learning has significant global implications, impacting education systems worldwide. To address this, governments and organizations need to prioritize foundational learning, invest in teacher training, and implement effective teaching methods that ensure all students acquire essential skills for lifelong learning.

@@ -1,0 +1,1 @@
+The moon offers a stable platform for space exploration, but it also presents challenges such as limited resources and the need to transport everything from Earth.

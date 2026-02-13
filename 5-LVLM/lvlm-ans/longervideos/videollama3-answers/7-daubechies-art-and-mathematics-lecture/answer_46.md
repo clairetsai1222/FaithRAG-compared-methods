@@ -1,0 +1,1 @@
+The '$100 Delta decision rule' suggests that if a decision results in a gain or loss of less than $100, it should be considered negligible and not given significant weight.

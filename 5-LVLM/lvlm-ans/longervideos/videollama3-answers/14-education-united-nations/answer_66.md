@@ -1,0 +1,1 @@
+He uses these concepts to evaluate opportunities and prioritize investments, focusing on those that align with Amazon's core values and offer potential for significant growth.

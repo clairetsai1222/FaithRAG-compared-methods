@@ -1,0 +1,1 @@
+The vloggers express a strong preference for the all-inclusive spa in Chengdu, highlighting its unique features and exceptional service. They contrast this with their previous accommodations, which were less luxurious and lacked certain amenities.

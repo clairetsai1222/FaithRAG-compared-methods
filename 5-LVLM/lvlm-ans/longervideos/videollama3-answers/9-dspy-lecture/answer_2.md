@@ -1,0 +1,1 @@
+The video highlights the use of vector embeddings, which enable more accurate retrieval of relevant information from large datasets.

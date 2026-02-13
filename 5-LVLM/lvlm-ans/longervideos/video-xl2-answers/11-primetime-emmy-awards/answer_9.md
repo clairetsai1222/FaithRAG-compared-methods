@@ -1,0 +1,1 @@
+Journalists face challenges such as censorship, pressure from powerful entities, and the need to navigate complex ethical dilemmas.

@@ -1,0 +1,1 @@
+By dragging and dropping the desired elements from the 'Elements' panel into the appropriate slots in the hierarchy.

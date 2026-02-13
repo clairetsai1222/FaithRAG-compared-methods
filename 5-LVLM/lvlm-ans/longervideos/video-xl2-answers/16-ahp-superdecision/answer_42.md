@@ -1,0 +1,1 @@
+The conflict in Ukraine has led to a significant increase in the U.S. Navy's budget, reflecting a shift in priorities towards national security and defense. This change necessitates reevaluating resource allocation and potentially adjusting strategic decisions to accommodate the heightened need for naval presence and capabilities.

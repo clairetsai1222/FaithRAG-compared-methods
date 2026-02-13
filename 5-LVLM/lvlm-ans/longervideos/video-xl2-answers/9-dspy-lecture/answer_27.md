@@ -1,0 +1,1 @@
+GNNs can enhance RAG systems by modeling complex relationships and dependencies between information, leading to more accurate and context-aware retrieval.

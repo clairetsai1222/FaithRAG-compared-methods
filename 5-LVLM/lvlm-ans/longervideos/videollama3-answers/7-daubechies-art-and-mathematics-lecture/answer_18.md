@@ -1,0 +1,1 @@
+She has developed techniques for image analysis and digital archiving that have been adopted by conservators and historians to analyze artworks.

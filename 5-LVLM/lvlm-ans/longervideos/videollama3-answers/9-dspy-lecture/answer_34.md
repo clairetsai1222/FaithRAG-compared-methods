@@ -1,0 +1,1 @@
+DSPy can generate synthetic data based on prompts, allowing for domain-specific training.

@@ -1,0 +1,1 @@
+The video explains that reusable rockets like New Glenn face challenges such as heat resistance, structural integrity, and the need for precise landing systems. Innovations include advanced materials, thermal protection systems, and sophisticated guidance and control systems to ensure successful landings.

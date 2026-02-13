@@ -1,0 +1,1 @@
+The goals are to ensure that all children have access to quality education, improve the learning experience for all students, and empower teachers with the skills they need.

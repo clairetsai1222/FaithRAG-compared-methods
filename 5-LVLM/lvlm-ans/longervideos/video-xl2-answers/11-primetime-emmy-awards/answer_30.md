@@ -1,0 +1,1 @@
+Yes, the success of games like 'Batro' demonstrates that indie game developers are gaining recognition and achieving commercial success, challenging the traditional dominance of large studios in the gaming industry.

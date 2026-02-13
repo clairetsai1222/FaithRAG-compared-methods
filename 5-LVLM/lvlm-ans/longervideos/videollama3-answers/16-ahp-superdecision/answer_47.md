@@ -1,0 +1,1 @@
+Decision Lens software utilizes a structured approach to optimize resource allocation by considering strategic value and cost constraints. The software enables organizations to evaluate different investment options based on their potential impact and feasibility, ensuring that resources are allocated effectively to maximize overall performance.

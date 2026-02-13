@@ -1,0 +1,1 @@
+The video highlights the significance of precise performance metrics in sports evaluation, emphasizing how small differences can influence strategic decisions and player selection.

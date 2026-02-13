@@ -1,0 +1,1 @@
+Bezos emphasizes the potential for Blue Origin to create a new industry, generate significant revenue, and contribute to space exploration.

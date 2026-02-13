@@ -1,0 +1,1 @@
+The National Park Service uses a hierarchical decision-making process to prioritize environmental cleanup projects, focusing on criteria such as 'Cleanliness of the site,' 'Exposure to public,' and 'Presence of endangered species.'

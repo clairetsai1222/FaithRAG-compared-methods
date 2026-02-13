@@ -1,0 +1,1 @@
+1:28 - The FIA has introduced the 'FIA Karting' program, which provides a standardized format and equipment for kart racing.

@@ -1,0 +1,1 @@
+The narrator explains that the killer whale's beaching behavior is believed to be a form of social learning, where experienced individuals teach younger ones. It also serves as a hunting strategy to catch prey trapped on the shore.

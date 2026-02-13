@@ -1,0 +1,1 @@
+Daubechies's team developed a method to remove the cradle interference from X-ray images, allowing for more accurate restoration of the paintings. This work has been applied to several important artworks, including the 'Mona Lisa.'

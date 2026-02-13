@@ -1,0 +1,1 @@
+Saint-Gobain's priorities include developing new materials for energy efficiency, reducing carbon footprint, and creating solutions for the circular economy.

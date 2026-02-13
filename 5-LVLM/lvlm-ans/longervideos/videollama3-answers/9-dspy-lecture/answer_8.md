@@ -1,0 +1,1 @@
+Signatures in DSPy are abstract representations of prompts, allowing for more flexibility and easier adaptation.

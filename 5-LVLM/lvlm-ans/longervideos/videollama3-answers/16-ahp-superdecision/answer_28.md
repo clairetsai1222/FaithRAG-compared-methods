@@ -1,0 +1,1 @@
+1. It enables cross-functional collaboration and holistic planning by allowing users to connect different departments and functions within an organization.

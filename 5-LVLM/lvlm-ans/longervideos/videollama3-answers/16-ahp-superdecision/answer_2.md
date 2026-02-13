@@ -1,0 +1,1 @@
+The video demonstrates visualizing priorities in a bar chart format, providing a clear representation of the relative importance of each alternative and criterion.

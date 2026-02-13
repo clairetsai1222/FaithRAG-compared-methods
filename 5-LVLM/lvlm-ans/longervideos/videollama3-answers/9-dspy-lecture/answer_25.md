@@ -1,0 +1,1 @@
+The 'tree traversal' method involves querying a tree structure, while the 'collapsed tree' method simplifies the tree into a single layer for retrieval.

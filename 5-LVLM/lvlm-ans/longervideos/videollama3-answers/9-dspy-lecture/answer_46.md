@@ -1,0 +1,1 @@
+The order of price movements can be verified by analyzing the sequence of high and low points in the price chart. In an uptrend, prices move higher with each subsequent high point, while in a downtrend, prices move lower with each subsequent low point.

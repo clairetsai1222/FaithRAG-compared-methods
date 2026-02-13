@@ -1,0 +1,1 @@
+The mother hippo gently nudges the calf with her mouth, allowing it to suckle from a nearby adult.

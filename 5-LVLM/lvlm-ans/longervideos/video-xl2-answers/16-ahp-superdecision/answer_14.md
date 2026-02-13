@@ -1,0 +1,1 @@
+Pairwise comparisons involve comparing two criteria at a time to determine their relative importance. In SuperDecisions, this is done by selecting the criteria and then clicking on the 'Compare' button, which opens a dialog box where users can rate the criteria based on their importance.

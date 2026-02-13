@@ -1,0 +1,1 @@
+Jeff Bezos suggests that this could lead to a "winner-takes-all" scenario in the AI industry, where only a few companies achieve dominance in specific domains.

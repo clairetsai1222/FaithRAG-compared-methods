@@ -1,0 +1,1 @@
+The announcement confirms the game's existence and the return of the protagonist, but it does not provide any new information about the game's development status or release date.

@@ -1,0 +1,1 @@
+Ratings models are beneficial for handling large numbers of criteria and alternatives, as they allow for more efficient data entry. They are particularly useful when the number of criteria or alternatives exceeds 10, making pairwise comparisons cumbersome.

@@ -1,0 +1,1 @@
+The 'demonstrate' phase involves generating demonstrations to illustrate desired behaviors. The 'search' phase retrieves relevant information for a query. The 'predict' phase uses the retrieved information to generate predictions.

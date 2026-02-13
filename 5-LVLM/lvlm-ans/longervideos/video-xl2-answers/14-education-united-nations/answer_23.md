@@ -1,0 +1,1 @@
+Education Cannot Wait bridges the gap by providing education services to children in crisis-affected contexts, ensuring they have access to learning opportunities even during emergencies.

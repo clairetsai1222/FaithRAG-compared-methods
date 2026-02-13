@@ -1,0 +1,1 @@
+By using a combination of stop losses, take profits, and position sizing.

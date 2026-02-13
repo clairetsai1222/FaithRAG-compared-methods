@@ -1,0 +1,1 @@
+He believes that the increasing cost of cyberattacks makes them less attractive to criminals, leading to a potential decrease in cybercrime.

@@ -1,0 +1,1 @@
+3:28 - By understanding the financial motivations behind cyberattacks, organizations can focus on reducing the potential gains for attackers, making it less profitable to launch attacks.

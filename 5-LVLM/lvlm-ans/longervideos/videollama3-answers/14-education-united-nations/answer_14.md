@@ -1,0 +1,1 @@
+Jeff Bezos emphasizes that education is crucial for empowering individuals, especially girls and women, to make informed decisions about their lives and break cycles of poverty.

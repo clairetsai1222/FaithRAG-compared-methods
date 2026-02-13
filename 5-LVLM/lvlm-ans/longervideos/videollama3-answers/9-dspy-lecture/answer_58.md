@@ -1,0 +1,1 @@
+2.1.3.1: By examining the performance of different trading strategies and comparing their returns, a trader can identify which strategies are most effective and where improvements can be made to increase profitability.

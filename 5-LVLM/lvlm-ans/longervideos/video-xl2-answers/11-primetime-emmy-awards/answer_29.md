@@ -1,0 +1,1 @@
+Developers emphasize that accessibility is not just a checklist item but an integral part of the game design process, ensuring inclusivity and making games enjoyable for all players.

@@ -1,0 +1,1 @@
+The video shows a step-by-step process of connecting criteria and sub-criteria to alternatives in the SuperDecisions software. It emphasizes the importance of proper linkage within the hierarchy, demonstrating how users can establish relationships between different levels of decision-making elements to create a comprehensive analysis framework.

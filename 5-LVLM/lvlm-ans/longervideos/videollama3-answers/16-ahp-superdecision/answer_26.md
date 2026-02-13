@@ -1,0 +1,1 @@
+Dr. Smith emphasizes that trust is a key factor in the decision-making process, highlighting the need to assess and mitigate risks associated with cloud adoption. He suggests using tools like risk assessment matrices and decision analysis software to help evaluate different scenarios and make informed choices.

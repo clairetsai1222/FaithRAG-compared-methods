@@ -1,0 +1,1 @@
+The '131' method involves three steps: identifying one key person to lead the task, choosing two people to support and assist, and setting a specific time limit for completion. This method encourages delegation, empowers team members, and fosters a culture of accountability and efficiency.

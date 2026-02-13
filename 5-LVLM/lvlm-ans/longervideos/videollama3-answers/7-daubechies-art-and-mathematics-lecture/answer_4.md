@@ -1,0 +1,1 @@
+Professor Caspers explained that mathematical techniques were used to analyze the frescoes' fragments, reconstruct their original arrangement, and digitally restore them.

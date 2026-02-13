@@ -1,0 +1,1 @@
+Xinjiang has a more developed transportation infrastructure with highways, railways, and airports. Sichuan is also well-connected but has less extensive infrastructure compared to Xinjiang.

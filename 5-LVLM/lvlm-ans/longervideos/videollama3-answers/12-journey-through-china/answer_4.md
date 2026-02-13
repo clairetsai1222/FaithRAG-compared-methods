@@ -1,0 +1,1 @@
+The video showcases the bustling city life of Beijing and Shanghai, contrasting with the serene beauty of the Great Wall and the rural countryside.

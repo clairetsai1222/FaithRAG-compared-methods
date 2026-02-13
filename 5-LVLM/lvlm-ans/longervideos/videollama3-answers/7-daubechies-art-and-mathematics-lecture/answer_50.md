@@ -1,0 +1,1 @@
+Catherine Corrigan explains that injury tolerance refers to the body's ability to withstand damage or harm. She mentions various methods used to understand human tolerance limits, including biomechanical analysis of rollover accidents and studies on bone fracture.

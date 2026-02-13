@@ -1,0 +1,1 @@
+He uses 'one-way doors' to represent decisions that are irreversible, while 'two-way doors' symbolize reversible choices. This framework helps him prioritize actions based on their potential impact and reversibility.

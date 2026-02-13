@@ -1,0 +1,1 @@
+Agility can be interpreted as the ability to adapt quickly to changing circumstances, such as market shifts or technological advancements. Clear terminology ensures that all stakeholders understand the specific meaning of 'agility' within the context of the decision-making process, preventing misinterpretations and ensuring effective communication among team members.

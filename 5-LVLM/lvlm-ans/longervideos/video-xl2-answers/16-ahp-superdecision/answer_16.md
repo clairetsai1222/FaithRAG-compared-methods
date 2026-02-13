@@ -1,0 +1,1 @@
+The process involves creating a cluster for each criterion, comparing alternatives within that cluster, and then synthesizing the results to obtain global priorities.

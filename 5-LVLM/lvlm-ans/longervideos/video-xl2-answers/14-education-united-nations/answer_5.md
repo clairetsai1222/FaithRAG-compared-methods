@@ -1,0 +1,1 @@
+The LEGO Foundation has partnered with the UNICEF to provide educational materials and support to children affected by conflict, natural disasters, and other crises.

@@ -1,0 +1,1 @@
+The UN has been actively advocating for the reopening of girls' schools in Afghanistan, highlighting the importance of education for girls.

@@ -1,0 +1,1 @@
+World leaders emphasize the need for global cooperation and investment in education, while young people highlight the importance of personalized learning, digital literacy, and addressing inequalities.

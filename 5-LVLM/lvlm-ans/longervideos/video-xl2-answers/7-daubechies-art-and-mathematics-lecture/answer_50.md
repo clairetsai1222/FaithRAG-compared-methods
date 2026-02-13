@@ -1,0 +1,1 @@
+Injury tolerance refers to the ability of humans to withstand physical injuries without permanent damage. Researchers use various methods like MRI scans, CT scans, and biomechanical simulations to study human tolerance limits for different types of injuries.

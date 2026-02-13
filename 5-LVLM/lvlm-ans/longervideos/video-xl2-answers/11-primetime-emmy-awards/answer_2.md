@@ -1,0 +1,1 @@
+Local news journalists face challenges in adapting to an ever-changing news environment, as highlighted by the discussion about the decline of print newspapers and the rise of digital platforms.

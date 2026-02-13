@@ -1,0 +1,1 @@
+Professor Caspers highlights the use of mathematical techniques to analyze the authenticity and provenance of artworks, as well as to understand the physical properties of aging materials.

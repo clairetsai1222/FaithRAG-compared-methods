@@ -1,0 +1,1 @@
+Transformational teaching involves educators inspiring students to think critically, take ownership of their learning, and become active participants in their education. This approach fosters student leadership by empowering them to question assumptions, challenge norms, and contribute to positive change within their communities.

@@ -1,0 +1,1 @@
+They face the risk of being crushed by passing boats.

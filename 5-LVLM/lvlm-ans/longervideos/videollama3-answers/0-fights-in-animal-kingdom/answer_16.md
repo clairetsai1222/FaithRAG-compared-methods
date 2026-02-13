@@ -1,0 +1,2 @@
+[25.17 - 34.69 seconds]
+Puffin parents face the challenge of finding enough fish to feed their chicks. With declining fish numbers, they struggle to provide sufficient nourishment for their offspring, impacting their ability to raise healthy chicks.

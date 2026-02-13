@@ -1,0 +1,1 @@
+Bezos wanted to avoid the pressure of having to choose between his political beliefs and his business interests.

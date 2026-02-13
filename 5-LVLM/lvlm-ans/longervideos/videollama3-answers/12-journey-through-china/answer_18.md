@@ -1,0 +1,1 @@
+The video shows the man and woman enjoying traditional Chinese food together, highlighting the importance of family and tradition in Chinese culture.

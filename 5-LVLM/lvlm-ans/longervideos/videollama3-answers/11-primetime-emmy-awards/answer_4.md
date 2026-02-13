@@ -1,0 +1,1 @@
+The video emphasizes the importance of representation in media, highlighting that diverse stories and characters help viewers see themselves reflected in what they watch.

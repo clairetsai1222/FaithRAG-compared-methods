@@ -1,0 +1,1 @@
+It uses a venomous tentacle to stun and immobilize its prey, which is then paralyzed by the venom. The man-of-war then secretes digestive enzymes to break down the prey's tissues, allowing it to consume the nutrients.

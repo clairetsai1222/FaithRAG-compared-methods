@@ -1,0 +1,1 @@
+Saint-Gobain's organizational structure, with a dedicated team focused on sustainability, allows for efficient implementation of sustainable practices across all its operations.

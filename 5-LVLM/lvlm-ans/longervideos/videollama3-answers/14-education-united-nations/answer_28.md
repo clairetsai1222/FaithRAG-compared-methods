@@ -1,0 +1,1 @@
+The speaker highlights the difficulties teachers encounter in conflict-affected areas, including a lack of resources, insecurity, and limited access to education. Addressing these challenges requires support from governments, international organizations, and communities to provide safe learning environments, training for teachers, and essential resources.

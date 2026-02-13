@@ -1,0 +1,1 @@
+Bezos believes humans are inherently motivated by self-interest and that companies thrive when they cater to this drive. He emphasizes the importance of aligning business goals with societal needs, suggesting that success comes from serving a broader purpose beyond profit maximization.

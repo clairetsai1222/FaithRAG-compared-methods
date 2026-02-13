@@ -1,0 +1,1 @@
+Daubechies mentioned her collaboration with the Van Gogh Museum in Amsterdam, where she applied mathematical techniques to analyze and restore paintings. She also discussed her work on analyzing the texture of animal fur in scientific studies.

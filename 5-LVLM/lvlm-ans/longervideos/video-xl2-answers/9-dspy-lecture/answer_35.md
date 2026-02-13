@@ -1,0 +1,1 @@
+The video suggests using a combination of causal reasoning and counterfactual reasoning to improve AI's ability to understand cause-and-effect relationships.

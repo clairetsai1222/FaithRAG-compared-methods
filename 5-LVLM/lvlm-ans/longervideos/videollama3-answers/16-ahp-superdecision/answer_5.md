@@ -1,0 +1,1 @@
+The inconsistency ratio can be improved by adding more nodes to the model, making it more complex and detailed.

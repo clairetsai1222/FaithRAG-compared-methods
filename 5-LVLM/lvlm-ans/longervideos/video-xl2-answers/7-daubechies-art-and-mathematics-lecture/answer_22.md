@@ -1,0 +1,1 @@
+They are using a new technology that reduces the need for heat in the production process.

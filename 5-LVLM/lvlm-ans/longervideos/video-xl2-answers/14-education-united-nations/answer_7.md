@@ -1,0 +1,1 @@
+Girls in Afghanistan face significant challenges in accessing secondary education due to cultural and societal norms, as well as the Taliban's restrictions on girls' education. Education Cannot Wait has responded by providing safe and inclusive learning environments for girls, offering scholarships, and advocating for policy changes that support girls' access to education.

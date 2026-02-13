@@ -1,0 +1,1 @@
+The narrator mentions that the crabs face a number of challenges during their migration, including predation by feral cats and dogs.

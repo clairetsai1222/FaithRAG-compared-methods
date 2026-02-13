@@ -1,0 +1,1 @@
+A 'profcon' is a startup that focuses on solving real-world problems and creating practical solutions, often in collaboration with academic institutions. Unlike traditional unicorn startups that prioritize rapid growth and market dominance, profcons emphasize innovation, sustainability, and ethical considerations.

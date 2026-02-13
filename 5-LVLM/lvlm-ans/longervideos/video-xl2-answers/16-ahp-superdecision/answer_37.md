@@ -1,0 +1,1 @@
+Decision Lens has been used by professional sports teams to improve player evaluation and selection by quantifying intangible attributes like leadership, work ethic, and teamwork. This allows for a more comprehensive assessment of players beyond just their physical abilities.

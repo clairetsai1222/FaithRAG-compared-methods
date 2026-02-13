@@ -1,0 +1,1 @@
+Ben mentions that DSP's in-context learning capabilities allow it to learn and adapt without retraining the entire LLM, making it more efficient and scalable.

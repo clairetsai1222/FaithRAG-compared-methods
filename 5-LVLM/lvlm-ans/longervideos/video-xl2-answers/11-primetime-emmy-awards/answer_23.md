@@ -1,0 +1,1 @@
+The host's excitement suggests that 'Elden Ring: Nights' could be a significant and potentially groundbreaking game, potentially setting new standards for the genre.

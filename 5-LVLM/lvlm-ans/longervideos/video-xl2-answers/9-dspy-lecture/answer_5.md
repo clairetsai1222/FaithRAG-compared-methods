@@ -1,0 +1,1 @@
+Lang Graph is a web-based platform that allows users to create and manage their own trading strategies. It provides tools for backtesting, risk management, and portfolio optimization.

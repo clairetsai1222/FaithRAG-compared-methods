@@ -1,0 +1,1 @@
+They described it as a 'crazy' and 'wild' place, filled with people from all over the world.

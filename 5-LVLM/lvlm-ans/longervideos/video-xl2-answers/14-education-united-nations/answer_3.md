@@ -1,0 +1,1 @@
+The video highlights the need for increased funding from governments, foundations, and private sector to support 'Education Cannot Wait' initiatives.

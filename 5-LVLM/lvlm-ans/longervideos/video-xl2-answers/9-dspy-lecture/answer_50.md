@@ -1,0 +1,1 @@
+It refers to paying unnecessary fees, such as for donations or subscriptions that don't directly contribute to trading performance.

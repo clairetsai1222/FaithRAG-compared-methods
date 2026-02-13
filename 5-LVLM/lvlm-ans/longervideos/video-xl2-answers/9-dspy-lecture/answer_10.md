@@ -1,0 +1,1 @@
+By using DSPy's 'train' function, which takes a training set and a metric as input.

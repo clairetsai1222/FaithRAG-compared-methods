@@ -1,0 +1,1 @@
+Charlotte Caspers explains that mathematical techniques were used to analyze the fragmented pieces of the frescoes, allowing for their reconstruction.

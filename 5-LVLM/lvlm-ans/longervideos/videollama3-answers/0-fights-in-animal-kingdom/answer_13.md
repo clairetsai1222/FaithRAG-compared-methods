@@ -1,0 +1,1 @@
+(0:41 - 1:39) The silk of Darwin's bark spider is the strongest natural fiber known, with a tensile strength greater than Kevlar. This strength allows the spider to build its web in a unique way, with a single sheet anchored to tree trunks and leaves, enabling it to capture prey more effectively.

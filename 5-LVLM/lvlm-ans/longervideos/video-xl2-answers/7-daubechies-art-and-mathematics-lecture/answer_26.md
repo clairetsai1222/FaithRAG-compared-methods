@@ -1,0 +1,1 @@
+They use a carbon-neutral manufacturing process that captures CO2 from the air and incorporates it into their products.

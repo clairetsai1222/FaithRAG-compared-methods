@@ -1,0 +1,1 @@
+Bezos wanted to avoid any potential conflicts of interest and ensure the Washington Post could remain independent and free from corporate pressures.

@@ -1,0 +1,1 @@
+Saint-Gobain's reorganization, which involved closing some plants and laying off workers, was driven by a commitment to sustainability. They aimed to reduce their environmental footprint by optimizing production processes and minimizing waste.

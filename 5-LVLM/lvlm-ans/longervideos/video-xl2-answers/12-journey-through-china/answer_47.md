@@ -1,0 +1,1 @@
+The 2024 Formula 1 season is expected to be highly competitive, with Red Bull and Ferrari being the dominant teams. However, McLaren's recent performance has shown signs of improvement, potentially challenging the established giants.

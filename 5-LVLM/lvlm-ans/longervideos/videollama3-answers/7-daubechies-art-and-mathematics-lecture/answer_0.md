@@ -1,0 +1,1 @@
+Professor Caspers highlights the application of mathematical tools in art history, specifically mentioning the use of image analysis to compare paintings by Mantegna. This approach helps in identifying subtle differences in style and technique, providing insights into the artist's evolution and influences.

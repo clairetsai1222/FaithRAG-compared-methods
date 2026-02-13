@@ -1,0 +1,2 @@
+1. New connections need to be added between the bottom level nodes and the top level node. These connections reflect the idea that all criteria are interdependent and collectively contribute to the overall goal.
+2. Additional connections should be added between the bottom level nodes, representing the interdependencies between different criteria. This emphasizes that each criterion is not independent but interconnected, influencing one another in a complex web of relationships.

@@ -1,0 +1,1 @@
+LangGraph offers a more efficient and scalable approach to multi-agent systems by utilizing a graph-based architecture, allowing for better communication and coordination between agents.

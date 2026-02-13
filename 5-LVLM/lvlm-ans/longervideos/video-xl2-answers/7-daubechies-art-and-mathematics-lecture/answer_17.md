@@ -1,0 +1,1 @@
+She mentioned the use of mathematics in art history, art conservation, and scientific research.

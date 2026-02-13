@@ -1,0 +1,1 @@
+They had to navigate the complexities of food safety regulations and ensure that the food was distributed in a way that minimized contact with others.

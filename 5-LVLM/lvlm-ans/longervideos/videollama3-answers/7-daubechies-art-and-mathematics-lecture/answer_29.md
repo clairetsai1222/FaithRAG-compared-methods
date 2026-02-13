@@ -1,0 +1,1 @@
+Benoit Bazin mentions a 70% drop in energy consumption and the launch of nine new low-carbon products.

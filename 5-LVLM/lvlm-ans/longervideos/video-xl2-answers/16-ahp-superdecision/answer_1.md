@@ -1,0 +1,1 @@
+To convert an AHP model into an ANP model, you need to add a new cluster node and connect it to all the nodes in the original AHP model. Then, you must enter judgments for each node's relative importance within that cluster.

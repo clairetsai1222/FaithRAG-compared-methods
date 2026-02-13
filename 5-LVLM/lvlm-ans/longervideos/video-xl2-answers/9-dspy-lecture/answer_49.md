@@ -1,0 +1,1 @@
+A 'doji' candle is a type of candlestick pattern in trading that indicates indecision. It's significant because it can signal potential reversal points or changes in market sentiment.

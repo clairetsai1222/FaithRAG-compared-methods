@@ -1,0 +1,1 @@
+The vloggers highlight the difficulties of navigating unfamiliar roads and finding reliable transportation in Xinjiang, emphasizing the importance of relying on locals for guidance.

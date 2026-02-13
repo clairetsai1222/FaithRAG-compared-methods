@@ -1,0 +1,1 @@
+Saint-Gobain uses a combination of data analysis, surveys, and focus groups to understand employee perspectives and concerns regarding sustainability. They also provide training and resources to help employees understand the importance of sustainability and their role in achieving it.

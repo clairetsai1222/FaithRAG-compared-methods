@@ -1,0 +1,3 @@
+1. Bezos believes that The Washington Post's coverage of his business ventures has been biased and unfair, leading him to question the integrity of the media. This experience likely fueled his desire for transparency and accountability in journalism.
+2. Bezos appreciates The Washington Post's commitment to fact-based reporting and believes that media should prioritize accuracy and fairness in their coverage. His experience with The Post may have influenced his support for journalistic excellence and his investment in The Washington Post itself.
+3. Bezos's personal story of overcoming challenges and building a successful company resonates with The Washington Post's focus on storytelling and human-interest journalism. He likely values the

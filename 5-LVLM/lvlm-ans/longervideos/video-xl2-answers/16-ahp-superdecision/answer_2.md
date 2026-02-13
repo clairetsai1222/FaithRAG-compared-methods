@@ -1,0 +1,1 @@
+The results can be visualized using a bar chart, where the height of each bar represents the priority value.

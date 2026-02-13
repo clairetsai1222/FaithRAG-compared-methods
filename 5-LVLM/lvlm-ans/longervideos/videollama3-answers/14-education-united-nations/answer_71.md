@@ -1,0 +1,1 @@
+Bezos views competition as a force for good, driving innovation and pushing companies to constantly improve.

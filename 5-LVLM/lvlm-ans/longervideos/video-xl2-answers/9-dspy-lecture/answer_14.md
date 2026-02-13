@@ -1,0 +1,1 @@
+Multi-hop searches involve breaking down complex questions into smaller, manageable parts and retrieving relevant information from a knowledge graph. This approach allows for more accurate and contextually appropriate responses by leveraging the interconnected data structure.

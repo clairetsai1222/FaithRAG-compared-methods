@@ -1,0 +1,1 @@
+State machines, state agents, and state spaces are concepts from computer science that can be used to model and analyze AI and LLMs. They help in understanding how these systems process information, make decisions, and interact with their environment.

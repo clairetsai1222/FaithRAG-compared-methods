@@ -1,0 +1,1 @@
+The video emphasizes directed acyclic graphs (DAGs) as a fundamental data structure in AI due to their ability to represent complex relationships and dependencies. The speaker explains how DAGs facilitate efficient computation, data flow, and reasoning in various applications, making them essential for understanding and working with AI models.

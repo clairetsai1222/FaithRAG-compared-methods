@@ -1,0 +1,1 @@
+The reorganization reflects a strategic shift towards sustainability, as the company diverts focus from traditional construction materials to more sustainable solutions.

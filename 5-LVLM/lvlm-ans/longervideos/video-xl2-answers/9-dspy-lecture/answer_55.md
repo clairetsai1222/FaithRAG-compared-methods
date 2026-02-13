@@ -1,0 +1,1 @@
+By analyzing historical trade data, one can simulate increasing position sizes and observe the resulting changes in the equity curve. This allows traders to assess potential risks and optimize their trading strategy accordingly.

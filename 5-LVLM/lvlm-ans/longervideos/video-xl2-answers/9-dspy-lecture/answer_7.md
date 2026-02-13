@@ -1,0 +1,1 @@
+Teleprompters act as optimizers for arbitrary pipelines, automatically generating prompts based on the desired output and input data.

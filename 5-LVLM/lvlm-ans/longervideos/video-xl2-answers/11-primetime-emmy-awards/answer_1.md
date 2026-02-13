@@ -1,0 +1,1 @@
+Local news often covers events that directly impact the community, and accurate reporting is crucial for informing residents about important issues.

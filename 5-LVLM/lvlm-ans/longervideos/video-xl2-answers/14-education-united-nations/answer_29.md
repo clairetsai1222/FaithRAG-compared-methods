@@ -1,0 +1,1 @@
+Education fosters understanding, tolerance, and respect for diversity. It provides a platform for dialogue and encourages critical thinking, enabling individuals to challenge prejudices and contribute to peaceful coexistence.

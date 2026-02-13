@@ -1,0 +1,1 @@
+Jeff Bezos attributes his problem-solving approach to his childhood experiences with his father, who was a 'genius engineer' and taught him to be curious and question assumptions.

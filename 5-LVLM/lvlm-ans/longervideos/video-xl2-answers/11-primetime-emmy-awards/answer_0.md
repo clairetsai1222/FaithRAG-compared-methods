@@ -1,0 +1,1 @@
+Local news stations often use community events, interviews with local figures, and personal stories to build trust and connect with viewers.

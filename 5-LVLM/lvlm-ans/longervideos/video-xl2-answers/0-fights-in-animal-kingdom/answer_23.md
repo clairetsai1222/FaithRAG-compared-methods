@@ -1,0 +1,1 @@
+The killer whale's beaching behavior is a result of its adaptation to hunting seals in shallow coastal waters. By beaching itself, the killer whale can create a powerful suction force that helps it capture and subdue its prey. This behavior has evolved over time as a specialized hunting technique for catching seals, which are difficult to catch in open water.

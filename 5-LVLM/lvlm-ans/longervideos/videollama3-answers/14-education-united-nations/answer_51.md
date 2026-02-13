@@ -1,0 +1,1 @@
+The video explores the advantages and disadvantages of using the moon as a base for further space exploration.

@@ -1,0 +1,1 @@
+Decision Lens software allows organizations to perform resource optimization by considering both strategic value and cost constraints. It helps in identifying the best mix of investments that maximize overall benefits while staying within budget limits, ensuring a balanced approach to decision-making.

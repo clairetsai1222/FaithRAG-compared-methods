@@ -1,0 +1,1 @@
+The video doesn't explicitly explain how the red-legged seriema birds avoid predators. It only shows them in flight, suggesting their agility and ability to evade threats.

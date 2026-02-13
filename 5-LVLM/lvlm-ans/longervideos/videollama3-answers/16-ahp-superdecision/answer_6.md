@@ -1,0 +1,1 @@
+The video demonstrates that sub-criteria can be added directly to the AHP hierarchy within the software, allowing for a more detailed and structured approach to decision-making.

@@ -1,0 +1,1 @@
+The 'overview effect' refers to the profound shift in perspective that astronauts experience when viewing Earth from space. Bezos describes this as a transformative experience, leading him to believe that humanity's future lies beyond Earth and that space exploration is crucial for our survival.

@@ -1,0 +1,1 @@
+By increasing the cost of an attack, organizations can make it less profitable for attackers to target them. This approach encourages attackers to focus their efforts on more vulnerable targets, thereby reducing the overall risk for the organization.

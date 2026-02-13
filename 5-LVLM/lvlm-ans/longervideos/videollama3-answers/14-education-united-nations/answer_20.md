@@ -1,0 +1,1 @@
+The UN plays a crucial role in mobilizing governments, civil society, and the private sector to prioritize education, ensuring that all children have access to quality learning opportunities.

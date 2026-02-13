@@ -1,0 +1,1 @@
+He invests in companies that are "insanely ambitious" and have the potential to create significant impact, even if they may seem impossible or unconventional.

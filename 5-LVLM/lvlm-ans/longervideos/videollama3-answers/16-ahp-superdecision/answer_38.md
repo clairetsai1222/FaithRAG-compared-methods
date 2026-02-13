@@ -1,0 +1,1 @@
+The software provides a platform for structured decision-making, allowing stakeholders to input their priorities and preferences in a transparent manner. It uses algorithms to analyze these inputs and generate recommendations that balance competing interests, promoting consensus-building and collaborative problem-solving.

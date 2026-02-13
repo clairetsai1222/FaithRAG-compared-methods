@@ -1,0 +1,1 @@
+The redistribution of wealth can provide the necessary financial resources to support education initiatives, particularly in underfunded regions.

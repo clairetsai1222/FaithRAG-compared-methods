@@ -1,0 +1,1 @@
+The nominated games emphasize open-world exploration, player choice, and a focus on community building.

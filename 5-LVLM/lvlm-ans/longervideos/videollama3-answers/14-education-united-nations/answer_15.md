@@ -1,0 +1,1 @@
+Jeff Bezos shares examples of girls in Africa who are forced to walk long distances to collect water, leaving them with limited time for education. He also mentions the lack of safe spaces for girls to learn, particularly in conflict zones.

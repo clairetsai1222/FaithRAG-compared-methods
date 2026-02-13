@@ -1,0 +1,1 @@
+Benoît Bazin mentions that Saint-Gobain aims to reduce their carbon footprint by 70% through their own actions and 30% through the value chain.

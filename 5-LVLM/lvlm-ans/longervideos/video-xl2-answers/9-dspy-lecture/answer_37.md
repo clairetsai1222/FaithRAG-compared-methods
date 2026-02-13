@@ -1,0 +1,1 @@
+Extreme multi-label classification (XMC) involves predicting multiple labels for a single input. A real-world example is tagging images with relevant tags, where each image can have multiple tags associated with it.

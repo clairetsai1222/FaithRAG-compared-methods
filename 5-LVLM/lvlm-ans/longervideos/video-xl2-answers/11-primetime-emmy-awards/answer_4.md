@@ -1,0 +1,1 @@
+It's important because it allows viewers to see themselves represented on screen, fostering a sense of inclusion and belonging.

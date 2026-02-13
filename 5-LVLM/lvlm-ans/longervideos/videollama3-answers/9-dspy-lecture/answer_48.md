@@ -1,0 +1,1 @@
+The speaker suggests that observing professional poker players can offer valuable insights into successful trading practices, implying that both poker and trading involve strategic decision-making and risk management.

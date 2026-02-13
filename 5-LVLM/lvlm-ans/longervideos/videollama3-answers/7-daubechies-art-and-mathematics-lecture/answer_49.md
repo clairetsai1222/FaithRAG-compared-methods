@@ -1,0 +1,1 @@
+ATDs are used to simulate human body movements and positions during vehicle crashes, providing data on impact forces and occupant dynamics. This information helps researchers understand injury mechanisms and develop safety standards.

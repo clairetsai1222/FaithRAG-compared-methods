@@ -1,0 +1,1 @@
+The video showcases a blend of colonial and modern architectural styles in Guangzhou. Traditional Chinese buildings with tiled roofs coexist with contemporary skyscrapers, reflecting the city's rich history and rapid urbanization.

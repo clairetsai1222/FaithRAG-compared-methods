@@ -1,0 +1,1 @@
+Darwin's bark spiders use a unique technique to construct their webs, creating a strong and sticky silk that can trap even the fastest insects. The silk is so strong that it can hold up to 10 times its own weight.

@@ -1,0 +1,1 @@
+The steps are: 1) Choose Goal, 2) Choose Node, 3) Choose Cluster, 4) Choose Criteria, and 5) Choose Alternatives.

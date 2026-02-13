@@ -1,0 +1,1 @@
+Digital connectivity can provide access to educational resources, online learning platforms, and virtual classrooms, enabling children from remote areas or those who face barriers to traditional education to learn and grow.

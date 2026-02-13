@@ -1,0 +1,1 @@
+It is a more fluid process based on individual initiative and cues from the environment.

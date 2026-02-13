@@ -1,0 +1,1 @@
+They release sperm into the water, which is then absorbed by the female.

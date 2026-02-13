@@ -1,0 +1,1 @@
+1. The dominance of indie games, highlighted by titles like 'Onimusha: Way of the Sword' and 'Stellar Blade.'

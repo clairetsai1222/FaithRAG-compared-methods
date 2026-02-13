@@ -1,0 +1,1 @@
+They encountered difficulties finding accommodations and navigating the unfamiliar cityscape.

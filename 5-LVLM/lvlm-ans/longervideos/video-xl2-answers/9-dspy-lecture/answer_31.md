@@ -1,0 +1,1 @@
+A 'stateful graph' in LangGraph means that each node maintains its own state, which can be updated during the execution of the graph. This allows for more complex interactions between nodes, as they can reference and modify each other's states throughout the process.

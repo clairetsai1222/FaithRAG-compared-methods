@@ -1,0 +1,1 @@
+Endurance racing drivers must manage long periods of sleep deprivation, intense physical exertion, and high levels of stress. In contrast, Formula 1 drivers face shorter but more frequent races with a focus on speed and precision.

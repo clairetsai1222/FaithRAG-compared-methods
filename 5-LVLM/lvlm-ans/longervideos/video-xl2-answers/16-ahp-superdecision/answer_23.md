@@ -1,0 +1,1 @@
+In the ANP model, new connections are added between nodes that were previously connected to the same cluster in the AHP model. These connections represent the interdependence of criteria within a cluster, indicating that the performance of one criterion can impact the performance of another within the same cluster.

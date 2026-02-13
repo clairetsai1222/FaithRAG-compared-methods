@@ -1,0 +1,1 @@
+Narrator: "Darwin's bark spiders are masters of web construction. They spin intricate webs using a unique silk that is both incredibly strong and flexible. This silk allows them to create webs that can catch prey with precision, showcasing their remarkable engineering skills."

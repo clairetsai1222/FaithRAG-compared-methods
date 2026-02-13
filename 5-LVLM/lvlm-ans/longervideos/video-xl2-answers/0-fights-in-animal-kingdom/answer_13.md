@@ -1,0 +1,1 @@
+Darwin's bark spider silk is incredibly strong and elastic, allowing the spider to create a web that can withstand strong winds. This property enables the spider to build its web in windy environments where other spiders struggle to maintain their webs.

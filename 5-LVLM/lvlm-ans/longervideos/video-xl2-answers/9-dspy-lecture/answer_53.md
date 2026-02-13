@@ -1,0 +1,1 @@
+The longer a trade is held, the more rollover costs are incurred.

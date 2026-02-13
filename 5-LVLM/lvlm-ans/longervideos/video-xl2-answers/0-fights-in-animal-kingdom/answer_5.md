@@ -1,0 +1,1 @@
+Army ants use a combination of chemical signals and physical coordination to hunt in groups, allowing them to overcome obstacles like fallen trees and navigate complex environments.

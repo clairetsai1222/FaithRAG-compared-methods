@@ -1,0 +1,1 @@
+Saint-Gobain uses a 'sustainability scorecard' to track and reward employees based on their individual contributions to sustainability goals.

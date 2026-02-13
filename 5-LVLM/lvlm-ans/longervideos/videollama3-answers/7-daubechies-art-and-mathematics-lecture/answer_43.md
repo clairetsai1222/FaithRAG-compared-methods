@@ -1,0 +1,1 @@
+The speaker emphasizes the need to listen intently to customers and understand their needs, even if they are not explicitly stated.

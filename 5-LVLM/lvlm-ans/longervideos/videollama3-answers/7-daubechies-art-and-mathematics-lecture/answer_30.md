@@ -1,0 +1,1 @@
+Saint-Gobain uses a three-level model with 'Goal,' 'Criteria,' and 'Judgments' to measure impact.

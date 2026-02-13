@@ -1,0 +1,1 @@
+Malala Yousafzai mentions that 100 million girls are now in school, up from 50 million when she first began speaking out.

@@ -1,0 +1,1 @@
+Both drivers face immense pressure to perform, but the rally driver's emotions are more intense and unpredictable due to the unpredictable nature of the sport.

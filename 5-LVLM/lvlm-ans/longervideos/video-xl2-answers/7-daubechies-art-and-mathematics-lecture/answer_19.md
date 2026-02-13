@@ -1,0 +1,1 @@
+They were concerned about the authenticity of the reconstructed panel and whether it would be accepted by the art community.

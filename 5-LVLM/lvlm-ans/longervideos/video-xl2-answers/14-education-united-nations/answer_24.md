@@ -1,0 +1,1 @@
+Digital technology, particularly through platforms like OpenAI and ChatGPT, can provide personalized learning experiences, access to educational resources, and facilitate communication between students and teachers. This is especially beneficial for marginalized learners who may not have access to traditional educational infrastructure.

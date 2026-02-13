@@ -1,0 +1,1 @@
+The research paper mentions that Microsoft's RAG model outperforms other models, including those from competitors like Google and OpenAI.

@@ -1,0 +1,1 @@
+Chimpanzees communicate through vocalizations, facial expressions, and body language. They coordinate their roles by using these signals to communicate their intentions and strategies during hunting.

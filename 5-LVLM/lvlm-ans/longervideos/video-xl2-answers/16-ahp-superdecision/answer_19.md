@@ -1,0 +1,1 @@
+The video demonstrates three visualization options: a bar chart, a line graph, and a 3D bar chart.

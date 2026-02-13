@@ -1,0 +1,1 @@
+While not explicitly stated, the video implies a rich cultural diversity influenced by various ethnic groups and historical events.

@@ -1,0 +1,1 @@
+Ratings are assigned to each criterion, and intensities are assigned to each node. These values are then used to calculate the overall priority of each node in relation to the goal.

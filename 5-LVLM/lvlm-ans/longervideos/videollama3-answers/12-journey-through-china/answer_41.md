@@ -1,0 +1,1 @@
+The FIA's recognition of Michelle Mouton's lifetime achievements highlights the evolving role of women in motorsports by acknowledging her contributions as a pioneer and advocate for gender equality. It emphasizes the progress made in breaking down barriers and creating opportunities for women in racing, showcasing the impact of trailblazers like Mouton on future generations.

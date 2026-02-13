@@ -1,0 +1,1 @@
+LLMs struggle with understanding the context and extracting relevant information from long texts, leading to inaccurate answers.

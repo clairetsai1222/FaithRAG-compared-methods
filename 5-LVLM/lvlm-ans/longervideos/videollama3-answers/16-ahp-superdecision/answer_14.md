@@ -1,0 +1,1 @@
+The narrator explains that pairwise comparisons involve comparing two alternatives at a time to determine their relative importance. In SuperDecisions, this is done through the 'Pairwise Comparisons' section of the software, where the user selects two nodes from the network and rates their relative importance.

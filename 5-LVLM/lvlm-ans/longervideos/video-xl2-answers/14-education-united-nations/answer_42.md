@@ -1,0 +1,1 @@
+He believes humans will live in space, with Earth serving as a backup plan.

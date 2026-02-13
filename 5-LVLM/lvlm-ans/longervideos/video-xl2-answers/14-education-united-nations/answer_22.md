@@ -1,0 +1,1 @@
+The 'Youth Declaration' represents a collective statement from young people around the world, outlining their vision for education and advocating for change. It emphasizes the importance of inclusive, equitable, and quality education for all, highlighting the need to address systemic issues like poverty, gender inequality, and climate change.

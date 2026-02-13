@@ -1,0 +1,1 @@
+The cast's reactions to the 'Martin' trailer, particularly their laughter and surprise at the use of profanity in a children's show, reflect how societal norms around language have shifted over time.

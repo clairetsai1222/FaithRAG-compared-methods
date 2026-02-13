@@ -1,0 +1,1 @@
+The digitization process involved taking photographs of each fragment, which were then converted into grayscale images. These images were analyzed using mathematical techniques to extract and represent the visual information in a different form, allowing for further analysis and reconstruction.

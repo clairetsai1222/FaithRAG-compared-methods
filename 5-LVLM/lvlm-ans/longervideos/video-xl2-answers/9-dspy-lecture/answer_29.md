@@ -1,0 +1,1 @@
+The DSP methodology introduces a new programming model that abstracts LLM pipelines as text transformation graphs. This allows for the decomposition of complex tasks into simpler subtasks, enabling LLMs to process and generate responses more effectively.

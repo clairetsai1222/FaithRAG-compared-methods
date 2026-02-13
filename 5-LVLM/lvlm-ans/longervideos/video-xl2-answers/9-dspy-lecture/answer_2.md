@@ -1,0 +1,1 @@
+The video introduces two innovative approaches: 'Pipe' and 'DPSyG.' Pipe utilizes a pipeline-based approach to optimize RAG systems, while DPSyG introduces a new programming model for RAG systems, automating prompting and optimizing pipelines.

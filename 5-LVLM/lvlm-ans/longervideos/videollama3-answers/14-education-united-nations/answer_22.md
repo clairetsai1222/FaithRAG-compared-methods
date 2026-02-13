@@ -1,0 +1,1 @@
+The 'Youth Declaration' is a collective statement outlining the youth's vision for education reform, emphasizing their commitment to action and collaboration with governments and other stakeholders.

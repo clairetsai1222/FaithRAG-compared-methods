@@ -1,0 +1,1 @@
+Bezos envisions a future where humans live in space, with a large colony on the moon. He believes this will be crucial for the survival of humanity and allow us to continue exploring and expanding our reach.

@@ -1,0 +1,1 @@
+Bootstrapping in DSPy involves using the model's own predictions as demonstrations to train it further, allowing for iterative improvement and more accurate responses.

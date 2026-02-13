@@ -1,0 +1,1 @@
+The otters are attracted to the caiman's scent, which they perceive as food.

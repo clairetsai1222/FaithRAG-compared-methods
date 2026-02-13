@@ -1,0 +1,1 @@
+It allows for the creation of a hierarchy of criteria and sub-criteria, enabling users to compare alternatives based on multiple levels of criteria.

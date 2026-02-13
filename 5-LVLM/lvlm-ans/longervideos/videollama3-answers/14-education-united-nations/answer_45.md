@@ -1,0 +1,1 @@
+Yes, Bezos's philanthropy focuses on education and supporting initiatives that empower individuals and communities. This aligns with his business philosophy of innovation, customer obsession, and long-term thinking.

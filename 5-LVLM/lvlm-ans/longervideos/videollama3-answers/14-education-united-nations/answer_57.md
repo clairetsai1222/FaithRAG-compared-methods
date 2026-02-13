@@ -1,0 +1,1 @@
+He acknowledges that AI can be a double-edged sword, bringing immense benefits but also posing significant risks. However, he believes that with responsible innovation and ethical considerations, the positive impact of AI can outweigh its challenges.

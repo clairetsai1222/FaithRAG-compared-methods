@@ -1,0 +1,1 @@
+By comparing the performance of different trading strategies and identifying which ones consistently outperform others.

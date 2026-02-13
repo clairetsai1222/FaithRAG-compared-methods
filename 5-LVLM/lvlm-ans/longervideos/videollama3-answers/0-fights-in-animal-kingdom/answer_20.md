@@ -1,0 +1,1 @@
+The outcome of the encounter was determined by the muskox's ability to defend itself and the wolves' persistence.

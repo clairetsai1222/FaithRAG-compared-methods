@@ -1,0 +1,1 @@
+The crisis in foundational learning, highlighted by the UN, affects education systems globally. It emphasizes the need for early childhood education and quality learning materials to ensure children develop strong foundational skills.

@@ -1,0 +1,1 @@
+The narrator emphasizes the importance of truth and factual reporting, especially in local news, because it directly impacts people's lives. False or misleading information can have serious consequences, leading to confusion, mistrust, and potentially harmful decisions.

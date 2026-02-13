@@ -1,0 +1,1 @@
+The vloggers initially expected to explore ancient ruins and historical sites. However, they found that most of the area was covered in sand and not well-preserved. They also discovered that the food in Turpan was surprisingly good, which added a positive element to their experience.

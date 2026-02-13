@@ -1,0 +1,1 @@
+The narrator explains that ratings are used to represent the relative importance of criteria, while intensities are used to represent the relative performance of alternatives against those criteria.

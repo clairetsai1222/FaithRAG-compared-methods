@@ -1,0 +1,1 @@
+The Munt Lab was a team of conservators and scientists who worked on the reconstruction project. They used advanced imaging techniques to analyze the original painting and guide the creation of the new panels.

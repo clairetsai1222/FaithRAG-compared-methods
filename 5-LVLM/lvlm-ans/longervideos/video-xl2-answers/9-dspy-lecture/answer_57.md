@@ -1,0 +1,1 @@
+To identify areas for improvement and refine trading strategies based on performance data.

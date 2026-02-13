@@ -1,0 +1,1 @@
+Parents and families play a crucial role in supporting children's education by providing a stable home environment, encouraging curiosity, and fostering lifelong learning.

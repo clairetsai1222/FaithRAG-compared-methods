@@ -1,0 +1,1 @@
+Saint-Gobain focuses on reducing carbon emissions and improving energy efficiency in buildings.

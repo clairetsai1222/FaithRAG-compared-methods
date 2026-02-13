@@ -1,0 +1,1 @@
+The video showcases a variety of TV shows, including 'Squid Game,' 'The Bear,' and 'The Last of Us,' highlighting the city's cultural richness.

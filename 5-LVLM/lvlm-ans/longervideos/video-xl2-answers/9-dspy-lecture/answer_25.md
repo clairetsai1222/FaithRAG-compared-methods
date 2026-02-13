@@ -1,0 +1,1 @@
+Tree traversal involves exploring the entire tree structure to find relevant information, while collapsed tree retrieval focuses on a specific subtree containing the answer.

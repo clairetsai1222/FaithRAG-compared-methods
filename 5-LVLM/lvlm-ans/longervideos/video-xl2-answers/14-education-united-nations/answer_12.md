@@ -1,0 +1,1 @@
+Governments and teachers can collaborate to improve the quality of teaching by providing better training, support, and resources.

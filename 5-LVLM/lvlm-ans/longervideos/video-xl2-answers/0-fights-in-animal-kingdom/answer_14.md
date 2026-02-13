@@ -1,0 +1,1 @@
+The Portuguese man-of-war uses its venomous tentacles to capture and paralyze small fish, which it then consumes.

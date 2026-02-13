@@ -1,0 +1,1 @@
+The range is calculated as the difference between the high and low prices within a specific time frame.

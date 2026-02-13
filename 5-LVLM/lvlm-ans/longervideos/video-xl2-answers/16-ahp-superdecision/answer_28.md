@@ -1,0 +1,1 @@
+Decision Lens allows users to create a network of interconnected nodes representing different aspects of a decision, enabling them to visualize and analyze the relationships between these elements.

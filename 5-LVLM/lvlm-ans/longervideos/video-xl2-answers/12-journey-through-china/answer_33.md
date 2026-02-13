@@ -1,0 +1,1 @@
+The FIA has made significant strides in promoting diversity and inclusivity. The 2024 season featured a record number of female drivers, with three women competing in the World Rally Championship. Additionally, the awards ceremony showcased a diverse group of winners from various countries, reflecting the global nature of motorsports.

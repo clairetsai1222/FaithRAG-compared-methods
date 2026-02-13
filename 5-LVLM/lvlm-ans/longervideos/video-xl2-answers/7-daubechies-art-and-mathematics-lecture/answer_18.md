@@ -1,0 +1,1 @@
+Her research on image processing and pattern recognition has led to the development of new techniques for analyzing and restoring artworks, such as virtual restoration and color remapping.

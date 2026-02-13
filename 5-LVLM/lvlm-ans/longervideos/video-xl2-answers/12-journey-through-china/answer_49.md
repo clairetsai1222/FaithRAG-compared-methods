@@ -1,0 +1,1 @@
+The FIA's initiatives aim to provide accessible and affordable opportunities for young people to engage in motorsports, fostering their passion for the sport and potentially leading to future talent development.

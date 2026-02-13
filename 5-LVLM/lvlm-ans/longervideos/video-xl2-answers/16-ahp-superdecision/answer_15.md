@@ -1,0 +1,1 @@
+The consistency ratio (CR) measures the consistency of judgments made in AHP. SuperDecisions automatically calculates the CR and provides a warning if it exceeds 0.1, indicating potential inconsistency in the decision-making process.

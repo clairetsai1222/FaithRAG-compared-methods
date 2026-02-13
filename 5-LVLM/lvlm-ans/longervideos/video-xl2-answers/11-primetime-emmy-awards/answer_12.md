@@ -1,0 +1,1 @@
+The anecdotes show that people believe KTLA will cover any story, no matter how small or seemingly insignificant. This trust allows them to rely on the station for information and support, even when other outlets might not.

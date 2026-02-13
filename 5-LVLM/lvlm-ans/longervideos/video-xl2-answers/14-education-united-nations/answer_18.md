@@ -1,0 +1,1 @@
+The video shows a young girl in a classroom, a group of girls walking to school, and a young woman speaking at the UN.

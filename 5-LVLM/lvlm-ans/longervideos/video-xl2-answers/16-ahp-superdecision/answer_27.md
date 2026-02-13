@@ -1,0 +1,1 @@
+In China, Microsoft focuses on data security and compliance with local regulations. In Germany, they emphasize data privacy and transparency. In the United States, their approach is more focused on data security and compliance with federal laws.

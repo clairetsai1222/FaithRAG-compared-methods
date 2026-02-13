@@ -1,0 +1,1 @@
+Jeff Bezos emphasizes the importance of 'truth-telling' within Amazon, encouraging employees to share their honest opinions and speak up when they disagree with company decisions.

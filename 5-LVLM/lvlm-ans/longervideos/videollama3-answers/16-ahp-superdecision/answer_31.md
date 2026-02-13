@@ -1,0 +1,1 @@
+1. John Yokim's early experiences with computers at the University of Pittsburgh, where he worked as a computer lab assistant and interned in the university's computer department, laid the foundation for his career in decision science.

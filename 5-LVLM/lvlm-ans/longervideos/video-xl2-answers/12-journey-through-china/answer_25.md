@@ -1,0 +1,1 @@
+The Bezeklik Thousand Buddha Caves are a UNESCO World Heritage Site, dating back to the Tang Dynasty. They were built as a Buddhist monastery and are known for their stunning frescoes depicting the life of Buddha and the history of the region.

@@ -1,0 +1,1 @@
+He emphasizes that while data is important, it's equally crucial to trust your instincts and take risks.

@@ -1,0 +1,1 @@
+The Flaming Mountains are a natural wonder in Turpan, known for their red sandstone formations. Legends tell of a princess who was turned into a mountain by her father to prevent her from marrying a foreign prince. The video explains that the mountains were formed due to volcanic activity and erosion over millions of years, creating a unique landscape.

@@ -1,0 +1,1 @@
+The rain-soaked track made it difficult for the drivers to maintain control of their cars, leading to a dramatic finish with multiple crashes and a last-minute victory for the winner.

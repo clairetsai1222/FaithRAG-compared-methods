@@ -1,0 +1,1 @@
+Bezos believes that excessive regulation can stifle innovation, suggesting a preference for a less regulated environment.

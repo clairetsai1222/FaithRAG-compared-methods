@@ -1,0 +1,1 @@
+Yes, Bezos's philanthropic efforts align with his business philosophy of reinvesting profits back into the company to fuel future growth.

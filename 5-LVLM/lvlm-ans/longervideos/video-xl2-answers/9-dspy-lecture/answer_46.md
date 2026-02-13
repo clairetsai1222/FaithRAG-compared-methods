@@ -1,0 +1,1 @@
+By using a candlestick chart, which visually represents the opening and closing prices of each trading session.

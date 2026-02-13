@@ -1,0 +1,1 @@
+The cultural performances, like those by Kenny Solheimano and Bukuru, add a vibrant layer of tradition and artistic expression to the FIA Awards ceremony. These performances not only entertain but also serve as a means to showcase the rich cultural heritage of Qatar, providing attendees with an immersive experience that goes beyond the formal aspects of the event.

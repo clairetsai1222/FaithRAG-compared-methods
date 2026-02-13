@@ -1,0 +1,1 @@
+The otters are initially curious about the caiman, but their behavior changes when they realize it is a threat.

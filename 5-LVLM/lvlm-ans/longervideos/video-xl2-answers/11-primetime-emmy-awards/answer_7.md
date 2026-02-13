@@ -1,0 +1,1 @@
+Themes of celebration, gratitude, and community were prevalent.

@@ -1,0 +1,1 @@
+Dr. Caspers mentions using a combination of X-ray, infrared, and ultraviolet light to capture the visual information of the fresco fragments.

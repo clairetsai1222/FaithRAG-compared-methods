@@ -1,0 +1,2 @@
+1. Building the hierarchy: This involves creating a network of nodes representing criteria, sub-criteria, and alternatives.
+2. Filling in the ratings: After the hierarchy is built, users input the relative importance of each node compared to its neighbors.
